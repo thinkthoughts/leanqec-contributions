@@ -1,0 +1,11 @@
+ℹ [1711/1711] Built submissions.Boundary (1.9s)
+info: submissions/Boundary.lean:53:0: 'RLT001A.Boundary.odd_row_not_orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submissions/Boundary.lean:54:0: 'RLT001A.Boundary.iceberg_m1_holds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submissions/Boundary.lean:55:0: 'RLT001A.Boundary.closedWalk_needs_moving_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submissions/Boundary.lean:56:0: 'RLT001A.Boundary.closedWalk_r1_vacuous' depends on axioms: [propext]
+info: submissions/Boundary.lean:57:0: 'RLT001A.Boundary.closedWalk_counts_steps_not_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submissions/Boundary.lean:58:0: 'RLT001A.Boundary.edgeParity_needs_connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1711 jobs).
+Axiom check passed for 2 module(s).
+replaying submissions.Boundary
+replaying LeanQECContrib

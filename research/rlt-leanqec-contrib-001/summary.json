@@ -1,0 +1,52 @@
+{
+ "accepted": true,
+ "blocked": [
+  "RLT-goals",
+  "RLT-lean-import",
+  "CATALOGUE-status"
+ ],
+ "by_kind": {
+  "baseline": {
+   "BLOCKED": 1,
+   "PASS": 16
+  },
+  "boundary_control": {
+   "PASS": 2
+  },
+  "compatibility": {
+   "BLOCKED": 2,
+   "PASS": 5
+  },
+  "evidence": {
+   "PASS": 4
+  },
+  "negative_control": {
+   "PASS": 16
+  },
+  "positive_control": {
+   "PASS": 3
+  }
+ },
+ "checks": 49,
+ "format": "rlt-leanqec-contrib/summary/1",
+ "goals_proved": 0,
+ "kernel_disagreements": 0,
+ "not_run": [],
+ "per_kernel_goal_closure_records": {
+  "nanoda": {
+   "PASS": 3072
+  },
+  "oxilean": {
+   "PASS": 3072
+  }
+ },
+ "phase": "RLT-LEANQEC-CONTRIB-001A",
+ "rlt_identity": "PINNED",
+ "verdicts": {
+  "BLOCKED": 3,
+  "FAIL": 0,
+  "INCONCLUSIVE": 0,
+  "NOT_RUN": 0,
+  "PASS": 46
+ }
+}

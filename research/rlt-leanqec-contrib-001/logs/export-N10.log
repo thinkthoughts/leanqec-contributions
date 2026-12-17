@@ -1,0 +1,15 @@
+PANIC at dumpConstant Export:235:6: Constant LeanQECContrib.DoesNotExist not found in environment.
+backtrace:
+$WORK/lean4export/.lake/build/bin/lean4export(+0x8635985) [0x564eb4f72985]
+$WORK/lean4export/.lake/build/bin/lean4export(+0x862cd27) [0x564eb4f69d27]
+$WORK/lean4export/.lake/build/bin/lean4export(lean_panic_fn_borrowed+0x2b) [0x564eb4f69e0b]
+$WORK/lean4export/.lake/build/bin/lean4export(panic spec at dumpConstant (lean4export)+0x2ae) [0x564eaf8bac7e]
+$WORK/lean4export/.lake/build/bin/lean4export(List.forIn'.loop [arity↓] spec at main (lean4export)+0x2b4) [0x564eaf8ae2f4]
+$WORK/lean4export/.lake/build/bin/lean4export(main [λ] (lean4export)+0x128) [0x564eaf8ae738]
+$WORK/lean4export/.lake/build/bin/lean4export(main [boxed, λ] (lean4export)+0x9) [0x564eaf8ae999]
+$WORK/lean4export/.lake/build/bin/lean4export(<apply/3>+0x970) [0x564eb4f79720]
+$WORK/lean4export/.lake/build/bin/lean4export(M.run [arity↓] (lean4export)+0x30) [0x564eaf8b04b0]
+$WORK/lean4export/.lake/build/bin/lean4export(+0x85ede47) [0x564eb4f2ae47]
+$WORK/lean4export/.lake/build/bin/lean4export(+0x85ee345) [0x564eb4f2b345]
+/lib/x86_64-linux-gnu/libc.so.6(+0x9cb64) [0x7fcd8d89cb64]
+/lib/x86_64-linux-gnu/libc.so.6(+0x129e8c) [0x7fcd8d929e8c]

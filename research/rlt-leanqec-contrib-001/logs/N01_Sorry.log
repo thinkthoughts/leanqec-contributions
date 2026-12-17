@@ -1,0 +1,6 @@
+✖ [1711/1711] Building submissions.N01_Sorry (1.7s)
+error: submissions/N01_Sorry.lean:5:8: declaration uses `sorry`
+error: Lean exited with code 1
+Some required targets logged failures:
+- submissions.N01_Sorry
+error: build failed

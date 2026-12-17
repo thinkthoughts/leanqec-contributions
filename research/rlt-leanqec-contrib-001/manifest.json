@@ -1,0 +1,153 @@
+{
+ "format": "rlt-leanqec-contrib/manifest/1",
+ "phase": "RLT-LEANQEC-CONTRIB-001A",
+ "upstream": {
+  "repository": "https://github.com/VerifiedQC/leanqec-contributions",
+  "commit": "357574e7a7c98ccbf3476e774c7e5091009bd9de",
+  "tree": "2c3a7caea911a28d8d9faa70e8b4b850654ede2c",
+  "files_sha256": {
+   ".github/workflows/proof-checks.yml": "f1ab45aae664812f878983029f097cc6fbe0c01693be3591b59351b930f4912d",
+   ".gitignore": "9ca1079da1eb805f0cdf26d0de3f2320e28e2d1cb2dfaf3afad0178aafbabc7b",
+   "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+   "LeanQECContrib.lean": "58fc4d7f8457aafa7192d8457520c3e2ed59c2992fb1633df80942034e9de59c",
+   "README.md": "d87b039cbb6ccb2faeeb54189093b624580ff8b36cae0d44d2fd6660c91469c2",
+   "lake-manifest.json": "7148956e45c1fb5705caf8eb30820ddec6302a4d9cc726b496db04013ad0aaa8",
+   "lakefile.toml": "36c0a143dbc9871b4e4fc7c885ccec69cb3859e78277313527d7ba4eef5c3258",
+   "lean-toolchain": "54727eec5cba149c18842e6deb5c41b369d66455c93ce135d7d5347c782b2325",
+   "scripts/CheckAxioms.lean": "b827aeeb6f5770031910c1687ee26c4ff580ff5b557ca76e816e425cb866a412",
+   "scripts/check-submissions.sh": "1c83d084643e051fcd4db09dea73797916bf66b0c2d84b44cc493a063c4aa17b"
+  }
+ },
+ "fork": {
+  "repository": "https://github.com/thinkthoughts/leanqec-contributions",
+  "base_commit": "5f79bfe9d5ce456570dd94929793b256179ae030",
+  "added_on_main": [
+   "RLT-ROADMAP.md"
+  ]
+ },
+ "lean": {
+  "toolchain": "leanprover/lean4:v4.30.0",
+  "version": "4.30.0",
+  "commit": "d024af099ca4bf2c86f649261ebf59565dc8c622",
+  "target": "x86_64-unknown-linux-gnu"
+ },
+ "lake_packages": {
+  "LeanQEC": {
+   "url": "https://github.com/VerifiedQC/Lean-QEC.git",
+   "rev": "3ecc50283caaa257c9da3a000ab57c5401039e2e"
+  },
+  "physlib": {
+   "url": "https://github.com/leanprover-community/physlib.git",
+   "rev": "d0ee4af6f490ce3811842fe874463bea8a33f4be"
+  },
+  "mathlib": {
+   "url": "https://github.com/leanprover-community/mathlib4.git",
+   "rev": "c5ea00351c28e24afc9f0f84379aa41082b1188f"
+  },
+  "doc-gen4": {
+   "url": "https://github.com/leanprover/doc-gen4",
+   "rev": "689fdeecf45e08cc048214680d40cfe2491be78b"
+  },
+  "plausible": {
+   "url": "https://github.com/leanprover-community/plausible",
+   "rev": "a456461b368b71d2accd95234832cd9c174b5437"
+  },
+  "LeanSearchClient": {
+   "url": "https://github.com/leanprover-community/LeanSearchClient",
+   "rev": "c5d5b8fe6e5158def25cd28eb94e4141ad97c843"
+  },
+  "importGraph": {
+   "url": "https://github.com/leanprover-community/import-graph",
+   "rev": "515cf9d0c00ece5e661f6de4326a53dedc1e8ea1"
+  },
+  "proofwidgets": {
+   "url": "https://github.com/leanprover-community/ProofWidgets4",
+   "rev": "a84b3e2475d5c5ab979567b1ad8aea21b764bcf8"
+  },
+  "aesop": {
+   "url": "https://github.com/leanprover-community/aesop",
+   "rev": "558915ae105bfd8074e22d597613d1961822adc2"
+  },
+  "Qq": {
+   "url": "https://github.com/leanprover-community/quote4",
+   "rev": "a6e6c34c4ef182f83b219a3a5a385f51f44bdc4c"
+  },
+  "batteries": {
+   "url": "https://github.com/leanprover-community/batteries",
+   "rev": "32dc18cde3684679f3c003de608743b57498c56f"
+  },
+  "Cli": {
+   "url": "https://github.com/leanprover/lean4-cli",
+   "rev": "6b907cf12b2e445ccb7c24bc208ef04a1f39e84c"
+  },
+  "leansqlite": {
+   "url": "https://github.com/leanprover/leansqlite",
+   "rev": "a1d21d8b5f230205bb04c3bff479383f66802c0b"
+  },
+  "UnicodeBasic": {
+   "url": "https://github.com/fgdorais/lean4-unicode-basic",
+   "rev": "f8c99ff779ec217063545b3b191747c92e7fbfb3"
+  },
+  "BibtexQuery": {
+   "url": "https://github.com/dupuisf/BibtexQuery",
+   "rev": "5d31b64fb703c5d77f6ef4d1fb958f9bdf1ea539"
+  },
+  "MD4Lean": {
+   "url": "https://github.com/acmepjz/md4lean",
+   "rev": "6a3fb240133bcb7e1a066fdc784b3fdc304e3fc5"
+  }
+ },
+ "mathlib_cache_modules": [
+  "Mathlib.Data.ZMod.Basic",
+  "Mathlib.InformationTheory.Hamming",
+  "Mathlib.LinearAlgebra.Matrix.ToLin",
+  "Mathlib.Data.Matrix.ColumnRowPartitioned",
+  "Mathlib.LinearAlgebra.Matrix.Kronecker",
+  "Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected"
+ ],
+ "permitted_axioms": [
+  "propext",
+  "Classical.choice",
+  "Quot.sound"
+ ],
+ "verification_tools": {
+  "lean4export": {
+   "repository": "https://github.com/leanprover/lean4export",
+   "tag": "v4.30.0",
+   "commit": "a3e35a584f59b390667db7269cd37fca8575e4bf",
+   "export_format": "3.1.0"
+  },
+  "rlt-rv and rlt-sdk": {
+   "repository": "https://github.com/thinkthoughts/rlt-rv",
+   "branch": "rlt-sdk-002-workspace",
+   "commit": "d432ab1b250b84db3f0033a0c0691091ea18a1a0",
+   "rlt_rv": "0.4.0",
+   "rlt_sdk": "0.1.0.dev3"
+  },
+  "rlt": {
+   "repository": "https://github.com/thinkthoughts/rlt",
+   "branch": "rlt-agent-001",
+   "commit": "06763c72114953a9b1f2251b8e7d993aae9674a6",
+   "rust_toolchain": "1.97.0"
+  },
+  "nanoda": {
+   "repository": "https://github.com/ammkrn/nanoda_lib",
+   "commit": "7aa17cf6d5aca6a298db935f5a317076db2d1e25",
+   "variant": "pinned",
+   "harness_executable_sha256": "49091e5c4886b621ba58d479b1287a1db16c679b246dbe92f47e8bcd8954b634"
+  },
+  "oxilean": {
+   "repository": "https://github.com/thinkthoughts/oxilean",
+   "branch": "rlt-oxi-001",
+   "commit": "fb610ffe3c2b3228f0ce064af50f89efe50ba484",
+   "upstream_source_commit": "906967a92fe89636fbf6c03b4baba748c0d30345",
+   "version": "0.1.7",
+   "executable_sha256": "f6b543187edb1b40e02c5aaafc1b7cbf1d4f66ec239c33b861681e7103084ab0"
+  }
+ },
+ "elan_installer": {
+  "url": "https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh",
+  "sha256_observed": "4e745b036b1b79a11c88efd607032cf10bf81ed51eada7a8428078975cb26727",
+  "note": "installer only; the toolchain it fetches is identified by the Lean commit above"
+ }
+}
