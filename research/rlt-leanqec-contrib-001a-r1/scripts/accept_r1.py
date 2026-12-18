@@ -167,6 +167,7 @@ def main() -> int:
     out.mkdir(parents=True, exist_ok=True)
     (out / "errors.log").write_text("")
     r = Run(work, out)
+    r.state["fresh"] = fresh
     up = r.up
     oxi_exe, nan_exe = str(work / "oxi/oxilean-verify"), str(work / "nanoda/rlt-oxi-nanoda-perdecl")
     files = MAN["upstream"]["files_sha256"]
@@ -530,7 +531,8 @@ def write_results(r: Run, work: Path, out: Path) -> int:
     order = {i: n for n, i in enumerate(EXPECTED_IDS)}
     rows = sorted(r.rows, key=lambda x: order.get(x["id"], len(order)))
     (out / "results.jsonl").write_text("".join(r.scrub(json.dumps(x, sort_keys=True, ensure_ascii=False)) + "\n" for x in rows))
-    st = r1lib.final_status(rows, EXPECTED_IDS, EXPECTED_UNRUN)
+    expected_unrun = {**EXPECTED_UNRUN, **({} if r.state.get("fresh") else {"LEAN-fresh-replay": "NOT_RUN"})}
+    st = r1lib.final_status(rows, EXPECTED_IDS, expected_unrun)
     kinds = sorted({x["kind"] for x in rows})
     gdoc, cc = r.state.get("gdoc"), r.state.get("cc")
     summary = {
