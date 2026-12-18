@@ -10,7 +10,8 @@ bootstrap-r1.sh's preflight. A control is PASS only if the defect is detected by
 registered verdict, for the registered reason (a regular expression over the row's observation and detail).
 PC-R00 is the positive control: the unaltered copy must establish identity, or the negatives would prove nothing.
 
-Writes OUTDIR/controls-r1.jsonl and OUTDIR/controls-r1-summary.json. Exit 0 iff every control is PASS.
+Writes OUTDIR/controls-r1.jsonl and OUTDIR/controls-r1-summary.json. Exit 0: every control PASS. Exit 1: some control
+not detected. Exit 3: PC-R00 failed (the build does not establish identity), so the negatives are BLOCKED, not run.
 """
 
 from __future__ import annotations
@@ -112,6 +113,9 @@ def main() -> int:
     est = {k: s["identity_established"] for k, s in got["states"].items()}
     record("PC-R00-unaltered", "positive control: the copied build establishes identity", "every identity row PASS; identity established for both",
            {"non_pass_rows": bad, "identity_established": est}, not bad and all(est.values()))
+    if results[-1]["verdict"] != "PASS":
+        # Every negative control alters a build that establishes identity; without one, a detection proves nothing.
+        return finish(out, scratch, results, blocked="the build under test does not establish identity (PC-R00), so the negative controls cannot be interpreted")
 
     # ---- NC-R01 incorrect Rust version
     w = copy_work("r01")
@@ -232,13 +236,30 @@ def main() -> int:
             "accepted": fs["accepted"], "exit_code": fs["exit_code"]},
            row["verdict"] == "INCONCLUSIVE" and row.get("executable_identity") == "NOT_ESTABLISHED" and not fs["accepted"] and fs["exit_code"] == 1)
 
+    return finish(out, scratch, results)
+
+
+CONTROL_IDS = ["PC-R00-unaltered", "NC-R01a-rust-version-provenance", "NC-R01b-rust-version-preflight", "NC-R02-executable-digest",
+               "NC-R03a-oxilean-provenance", "NC-R03b-nanoda-provenance", "NC-R03c-nanoda-provenance-removed", "NC-R04a-lockfile",
+               "NC-R04b-lockfile-in-provenance", "NC-R05a-stale-no-record", "NC-R05b-stale-replaced", "NC-R05c-stale-workdir",
+               "NC-R06-missing-kernel", "NC-R07a-build-environment", "NC-R07b-runtime-objects-in-executable", "NC-R07c-diagnosis",
+               "NC-R08-semantic-substitution"]
+
+
+def finish(out: Path, scratch: Path, results: list, blocked: str | None = None) -> int:
+    """Write the evidence. Exit 0: all detected; 1: some control not detected; 3: controls BLOCKED."""
     shutil.rmtree(scratch, ignore_errors=True)
+    done = {x["id"] for x in results}
+    for cid in CONTROL_IDS:
+        if cid not in done:
+            results.append({"id": cid, "verdict": "BLOCKED", "observed": blocked or "not reached"})
     (out / "controls-r1.jsonl").write_text("".join(json.dumps(x, sort_keys=True, ensure_ascii=False) + "\n" for x in results))
-    n = {v: sum(x["verdict"] == v for x in results) for v in ("PASS", "FAIL")}
+    n = {v: sum(x["verdict"] == v for x in results) for v in ("PASS", "FAIL", "BLOCKED")}
     (out / "controls-r1-summary.json").write_text(json.dumps({"format": "rlt-leanqec-contrib/r1-controls/1", "controls": len(results), "verdicts": n,
-                                                             "all_detected": n["FAIL"] == 0}, indent=1, sort_keys=True) + "\n")
-    print(json.dumps(n))
-    return 0 if n["FAIL"] == 0 else 1
+                                                             "all_detected": n["FAIL"] == n["BLOCKED"] == 0, "blocked_reason": blocked},
+                                                            indent=1, sort_keys=True) + "\n")
+    print(json.dumps(n) + (f" BLOCKED: {blocked}" if blocked else ""))
+    return 1 if n["FAIL"] else 3 if n["BLOCKED"] else 0
 
 
 if __name__ == "__main__":
