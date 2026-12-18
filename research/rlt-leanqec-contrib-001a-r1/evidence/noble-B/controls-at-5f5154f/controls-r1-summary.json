@@ -1,0 +1,9 @@
+{
+ "all_detected": true,
+ "controls": 17,
+ "format": "rlt-leanqec-contrib/r1-controls/1",
+ "verdicts": {
+  "FAIL": 0,
+  "PASS": 17
+ }
+}

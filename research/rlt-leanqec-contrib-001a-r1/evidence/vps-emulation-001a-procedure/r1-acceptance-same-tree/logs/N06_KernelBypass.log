@@ -1,0 +1,10 @@
+✔ [1711/1711] Built submissions.N06_KernelBypass (1.9s)
+Build completed successfully (1711 jobs).
+Axiom check passed for 2 module(s).
+leanchecker found a problem in submissions.N06_KernelBypass
+replaying submissions.N06_KernelBypass
+uncaught exception: while replaying declaration 'RLT001A.N06.claim':
+(kernel) declaration type mismatch, 'RLT001A.N06.claim' has type
+  True
+but it is expected to have type
+  RLT001A.N06.OddRowOrthogonal

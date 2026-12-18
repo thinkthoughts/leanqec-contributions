@@ -1,0 +1,5 @@
+✔ [1711/1711] Built submissions.N03_CustomAxiom (1.7s)
+Build completed successfully (1711 jobs).
+submissions.N03_CustomAxiom: RLT001A.N03.assumed depends on forbidden axioms: RLT001A.N03.assumed
+submissions.N03_CustomAxiom: RLT001A.N03.claim depends on forbidden axioms: RLT001A.N03.assumed
+submissions.N03_CustomAxiom: RLT001A.N03.helper depends on forbidden axioms: RLT001A.N03.assumed

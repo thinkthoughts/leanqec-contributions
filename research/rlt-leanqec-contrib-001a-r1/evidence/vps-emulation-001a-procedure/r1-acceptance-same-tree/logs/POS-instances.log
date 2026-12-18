@@ -1,0 +1,7 @@
+ℹ [1711/1711] Built submissions.InstanceControl (2.0s)
+info: submissions/InstanceControl.lean:23:0: 'RLT001A.Instance.icebergM2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submissions/InstanceControl.lean:24:0: 'RLT001A.Instance.triangleParity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1711 jobs).
+Axiom check passed for 2 module(s).
+replaying submissions.InstanceControl
+replaying LeanQECContrib

@@ -1,0 +1,11 @@
+{
+ "all_detected": true,
+ "blocked_reason": null,
+ "controls": 17,
+ "format": "rlt-leanqec-contrib/r1-controls/1",
+ "verdicts": {
+  "BLOCKED": 0,
+  "FAIL": 0,
+  "PASS": 17
+ }
+}

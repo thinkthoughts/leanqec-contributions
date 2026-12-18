@@ -1,0 +1,17 @@
+{"expected_detection": "every identity row PASS; identity established for both", "id": "PC-R00-unaltered", "intent": "positive control: the copied build establishes identity", "observed": {"identity_established": {"nanoda": false, "oxilean": false}, "non_pass_rows": {"ID-build-environment": "FAIL", "ID-nanoda-build": "FAIL", "ID-oxilean-build": "FAIL"}}, "verdict": "FAIL"}
+{"id": "NC-R01a-rust-version-provenance", "observed": "the build under test does not establish identity (PC-R00), so the negative controls cannot be interpreted", "verdict": "BLOCKED"}
+{"id": "NC-R01b-rust-version-preflight", "observed": "the build under test does not establish identity (PC-R00), so the negative controls cannot be interpreted", "verdict": "BLOCKED"}
+{"id": "NC-R02-executable-digest", "observed": "the build under test does not establish identity (PC-R00), so the negative controls cannot be interpreted", "verdict": "BLOCKED"}
+{"id": "NC-R03a-oxilean-provenance", "observed": "the build under test does not establish identity (PC-R00), so the negative controls cannot be interpreted", "verdict": "BLOCKED"}
+{"id": "NC-R03b-nanoda-provenance", "observed": "the build under test does not establish identity (PC-R00), so the negative controls cannot be interpreted", "verdict": "BLOCKED"}
+{"id": "NC-R03c-nanoda-provenance-removed", "observed": "the build under test does not establish identity (PC-R00), so the negative controls cannot be interpreted", "verdict": "BLOCKED"}
+{"id": "NC-R04a-lockfile", "observed": "the build under test does not establish identity (PC-R00), so the negative controls cannot be interpreted", "verdict": "BLOCKED"}
+{"id": "NC-R04b-lockfile-in-provenance", "observed": "the build under test does not establish identity (PC-R00), so the negative controls cannot be interpreted", "verdict": "BLOCKED"}
+{"id": "NC-R05a-stale-no-record", "observed": "the build under test does not establish identity (PC-R00), so the negative controls cannot be interpreted", "verdict": "BLOCKED"}
+{"id": "NC-R05b-stale-replaced", "observed": "the build under test does not establish identity (PC-R00), so the negative controls cannot be interpreted", "verdict": "BLOCKED"}
+{"id": "NC-R05c-stale-workdir", "observed": "the build under test does not establish identity (PC-R00), so the negative controls cannot be interpreted", "verdict": "BLOCKED"}
+{"id": "NC-R06-missing-kernel", "observed": "the build under test does not establish identity (PC-R00), so the negative controls cannot be interpreted", "verdict": "BLOCKED"}
+{"id": "NC-R07a-build-environment", "observed": "the build under test does not establish identity (PC-R00), so the negative controls cannot be interpreted", "verdict": "BLOCKED"}
+{"id": "NC-R07b-runtime-objects-in-executable", "observed": "the build under test does not establish identity (PC-R00), so the negative controls cannot be interpreted", "verdict": "BLOCKED"}
+{"id": "NC-R07c-diagnosis", "observed": "the build under test does not establish identity (PC-R00), so the negative controls cannot be interpreted", "verdict": "BLOCKED"}
+{"id": "NC-R08-semantic-substitution", "observed": "the build under test does not establish identity (PC-R00), so the negative controls cannot be interpreted", "verdict": "BLOCKED"}

@@ -1,0 +1,3 @@
+info: submissions/InstanceControl.lean:23:0: 'RLT001A.Instance.icebergM2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: submissions/InstanceControl.lean:24:0: 'RLT001A.Instance.triangleParity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1710 jobs).

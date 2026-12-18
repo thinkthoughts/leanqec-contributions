@@ -1,0 +1,59 @@
+PASS         ID-upstream                        {'commit': '357574e7a7c98ccbf3476e774c7e5091009bd9de', 'tree': '2c3a7caea911a28d8d9faa70e8b4b850654ede2c', 'modified': ''}
+PASS         ID-fork-preserved                  []
+PASS         ID-toolchain                       4.30.0 d024af099ca4bf2c86f649261ebf59565dc8c622
+PASS         ID-dependencies                    {}
+PASS         ID-tool-lean4export                a3e35a584f59b390667db7269cd37fca8575e4bf
+PASS         ID-tool-rlt-rv                     d432ab1b250b84db3f0033a0c0691091ea18a1a0
+PASS         ID-tool-rlt                        06763c72114953a9b1f2251b8e7d993aae9674a6
+PASS         ID-tool-oxilean                    fb610ffe3c2b3228f0ce064af50f89efe50ba484
+PASS         ID-tool-clean                      {}
+PASS         ID-lockfiles                       {'oxilean/Cargo.lock': '7a4e22b0d38ae539912aac04c33d82465f021f342ac673616ee5bc5e365c6a13', 'rlt-rv/backends/nanoda/harness/Cargo.lock': 'cba56cdc20f66
+PASS         ID-rust-toolchain                  {'nanoda': '1.97.0', 'oxilean': '1.97.0', 'r1-build-record': 'rustc 1.97.0 (2d8144b78 2026-07-07)'}
+PASS         ID-nanoda-provenance               [True, 'pinned']
+PASS         ID-oxilean-provenance              True
+PASS         ID-build-record                    []
+FAIL         ID-build-environment               ["crtbeginS.o from 'libgcc-11-dev 11.4.0-1ubuntu1~22.04.5' (registered 'libgcc-13-dev 13.3.0-6ubuntu2~24.04.1')", "crtendS.o from 'libgcc-11-dev 11.4.
+FAIL         ID-nanoda-build                    ['pinned', 'ddd38910c8291cd495b416665e4abfb320fe56761473ebe3c8309250be1ecd1c']
+FAIL         ID-oxilean-build                   47b474c3382e9366913acceb156f98a445f1d21a8a84948ebb689001b4757575
+PASS         LEAN-build                         [0, True]
+PASS         LEAN-acceptance                    [0, 'accepted', True, True]
+PASS         LEAN-fresh-replay                  0
+PASS         STMT-inventory                     [16, [], ['def'], '4.30.0', 'd024af099ca4bf2c86f649261ebf59565dc8c622', '3.1.0']
+PASS         STMT-no-admissions                 [[], ['LeanQECContrib.IcebergWeightTwoGoal._proof_1', 'LeanQECContrib.ParityBlockConstantGoal._proof_1'], []]
+PASS         ID-goal-export                     ['32794311808dd6ce09d23d395bb875483523eb279ba99e23aa9f12686ee3b229', 3072]
+PASS         STMT-meaning-digests               {'LeanQECContrib.IcebergOrthogonalityGoal': 'c5f0ca01b02e9e3ebad9779adb72fc834d90e8344a86d482d620ad2431bebc15', 'LeanQECContrib.IcebergWeightOneGoal':
+INCONCLUSIVE IND-goal-closures                  [{'agree_pass': 3072}, [0, 0]]
+PASS         POS-instances                      [0, 'accepted', 2, True]
+PASS         BND-boundaries                     [0, 'accepted', 6, True]
+PASS         N01_Sorry                          [True, 'build', True]
+PASS         N02_SilencedSorry                  [True, 'axioms', True]
+PASS         N03_CustomAxiom                    [True, 'axioms', True]
+PASS         N04_NativeDecide                   [True, 'axioms', True]
+PASS         N05_FalseOddRow                    [True, 'build', True]
+PASS         N06_KernelBypass                   [True, 'kernel', True]
+PASS         N07-upstream-scope                 [0, 'accepted']
+PASS         N08-upstream-scope                 [0, 'accepted']
+PASS         N08-tampered-statement             [True, ['LeanQECContrib.IcebergOrthogonalityGoal']]
+PASS         ID-upstream-restored               ['', 0]
+INCONCLUSIVE IND-sdk-gate-positive              ['VERIFIED_PASS', [], []]
+INCONCLUSIVE IND-engines-positive               ['agree_pass']
+INCONCLUSIVE IND-engines-boundary               ['agree_pass']
+INCONCLUSIVE N06-independent                    [{'oxilean': 'FAIL', 'nanoda': 'FAIL'}, 1]
+INCONCLUSIVE N09-swapped-proof                  {'oxilean': 'FAIL', 'nanoda': 'FAIL'}
+INCONCLUSIVE N02-sdk-gate                       ['NOT_ESTABLISHED', ['RLT001A.N02.claim:axiom_policy'], 'SATISFIED']
+INCONCLUSIVE N03-sdk-gate                       ['NOT_ESTABLISHED', ['RLT001A.N03.claim:axiom_policy'], 'SATISFIED']
+INCONCLUSIVE N07-sdk-gate                       ['NOT_ESTABLISHED', ['RLT001A.N07.claim:statement_correspondence'], 'FAILED']
+INCONCLUSIVE N10-missing-target                 [0, True, 'NOT_ESTABLISHED', True]
+PASS         N11-truncated-export               ExportError
+INCONCLUSIVE CAND-ingredients                   [[], {'agree_pass': 3733}, [], [0, 0]]
+PASS         RLT-instance-iceberg               VERIFIED
+PASS         RLT-instance-walk                  VERIFIED
+PASS         RLT-parity-core                    VERIFIED
+PASS         RLT-parity-core-in-Q               NOT_VERIFIED
+PASS         RLT-negative                       NOT_VERIFIED
+PASS         RLT-language-boundary              ['EXECUTION_ERROR', True, False]
+BLOCKED      RLT-goals                          0
+BLOCKED      RLT-lean-import                    no importer exists
+BLOCKED      CATALOGUE-status                   page not reachable from this environment
+PASS         COMP-closed-walk                   [0, True]
+{"PASS": 41, "FAIL": 3, "BLOCKED": 3, "INCONCLUSIVE": 11, "NOT_RUN": 0} exit 1 | failed: ['ID-nanoda-build', 'ID-oxilean-build', 'ID-build-environment'] | inconclusive: ['IND-goal-closures', 'IND-sdk-gate-positive', 'IND-engines-positive', 'IND-engines-boundary', 'N06-independent', 'N09-swapped-proof', 'N02-sdk-gate', 'N03-sdk-gate', 'N07-sdk-gate', 'N10-missing-target', 'CAND-ingredients'] | blocked: ['RLT-goals', 'RLT-lean-import', 'CATALOGUE-status'] | not run: []

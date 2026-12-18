@@ -1,0 +1,67 @@
+[
+    {
+        "Id": "sha256:29a96639504d277eb742dcb3244b2d382e35ecc5ea597da88669302423f4914a",
+        "RepoTags": [
+            "rlt-leanqec-r1:jammy-emulation"
+        ],
+        "RepoDigests": [
+            "rlt-leanqec-r1@sha256:29a96639504d277eb742dcb3244b2d382e35ecc5ea597da88669302423f4914a"
+        ],
+        "Comment": "buildkit.dockerfile.v0",
+        "Created": "2026-12-17T16:31:41.282574756-07:00",
+        "Config": {
+            "Env": [
+                "PATH=/opt/cargo/bin:/opt/elan/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "DEBIAN_FRONTEND=noninteractive",
+                "LANG=C.UTF-8",
+                "LC_ALL=C.UTF-8",
+                "TZ=UTC",
+                "SOURCE_DATE_EPOCH=0",
+                "RUSTUP_HOME=/opt/rustup",
+                "CARGO_HOME=/opt/cargo",
+                "ELAN_HOME=/opt/elan",
+                "RUSTUP_TOOLCHAIN=1.97.0"
+            ],
+            "Cmd": [
+                "/bin/bash"
+            ],
+            "Labels": {
+                "org.opencontainers.image.version": "22.04"
+            },
+            "Shell": [
+                "/bin/bash",
+                "-euo",
+                "pipefail",
+                "-c"
+            ]
+        },
+        "Architecture": "amd64",
+        "Os": "linux",
+        "Size": 4904979093,
+        "RootFS": {
+            "Type": "layers",
+            "Layers": [
+                "sha256:ca472aeda8330d3fdfe3dbe0fa070f826118b2973f0c4b5c0ff5330adc5dcca1",
+                "sha256:e85f54824f9bf2f7ed9987a1dd4e2f1d1f59a564dedd18f24f22129a03e35729",
+                "sha256:0162af9e4b2381f82d0f3ef26b45751a270b534f203de67c980591cc8c1bd971",
+                "sha256:ce3359c6ac500bd06642c9efbe970c9e60cdea2c49642c9c09f178f8bba7f424"
+            ]
+        },
+        "Metadata": {
+            "LastTagTime": "2026-12-17T23:34:04.730056754Z"
+        },
+        "Descriptor": {
+            "mediaType": "application/vnd.oci.image.index.v1+json",
+            "digest": "sha256:29a96639504d277eb742dcb3244b2d382e35ecc5ea597da88669302423f4914a",
+            "size": 856
+        },
+        "Identity": {
+            "Build": [
+                {
+                    "Ref": "intfhj0p9mrkx5r43ztz388q2",
+                    "CreatedAt": "2026-12-17T16:34:23.057227749-07:00"
+                }
+            ]
+        }
+    }
+]

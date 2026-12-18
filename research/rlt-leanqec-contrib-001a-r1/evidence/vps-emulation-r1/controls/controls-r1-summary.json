@@ -1,0 +1,11 @@
+{
+ "all_detected": false,
+ "blocked_reason": "the build under test does not establish identity (PC-R00), so the negative controls cannot be interpreted",
+ "controls": 17,
+ "format": "rlt-leanqec-contrib/r1-controls/1",
+ "verdicts": {
+  "BLOCKED": 16,
+  "FAIL": 1,
+  "PASS": 0
+ }
+}

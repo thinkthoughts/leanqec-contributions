@@ -1,0 +1,69 @@
+{
+ "executables": {
+  "nanoda": {
+   "comment": [
+    "rustc version 1.97.0 (2d8144b78 2026-07-07)",
+    "GCC: (Ubuntu 11.4.0-1ubuntu1~22.04.5) 11.4.0",
+    "Linker: LLD 22.1.6 (/checkout/src/llvm-project/llvm 08c84e69a84d95936296dfcab0e38b34100725d5)"
+   ],
+   "differences_confined_to_volatile_metadata": true,
+   "readable": true,
+   "registered_comment": [
+    "rustc version 1.97.0 (2d8144b78 2026-07-07)",
+    "GCC: (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+    "Linker: LLD 22.1.6 (/checkout/src/llvm-project/llvm 08c84e69a84d95936296dfcab0e38b34100725d5)"
+   ],
+   "sections_differing": [
+    ".comment",
+    ".note.gnu.build-id"
+   ]
+  },
+  "oxilean": {
+   "comment": [
+    "rustc version 1.97.0 (2d8144b78 2026-07-07)",
+    "GCC: (Ubuntu 11.4.0-1ubuntu1~22.04.5) 11.4.0",
+    "Linker: LLD 22.1.6 (/checkout/src/llvm-project/llvm 08c84e69a84d95936296dfcab0e38b34100725d5)"
+   ],
+   "differences_confined_to_volatile_metadata": true,
+   "readable": true,
+   "registered_comment": [
+    "rustc version 1.97.0 (2d8144b78 2026-07-07)",
+    "GCC: (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+    "Linker: LLD 22.1.6 (/checkout/src/llvm-project/llvm 08c84e69a84d95936296dfcab0e38b34100725d5)"
+   ],
+   "sections_differing": [
+    ".comment",
+    ".note.gnu.build-id"
+   ]
+  }
+ },
+ "kernel_states": {
+  "nanoda": {
+   "available": true,
+   "byte_identity": false,
+   "detail": "nanoda_lib per-declaration harness (research comparison engine), pinned build of nanoda_lib 7aa17cf (sha256 ddd38910c8291cd4\u2026)",
+   "executable": "$WORK/nanoda/rlt-oxi-nanoda-perdecl",
+   "identity_established": false,
+   "present": true,
+   "provenance_ok": true,
+   "provenance_rust_toolchain": "1.97.0",
+   "registered_sha256": "49091e5c4886b621ba58d479b1287a1db16c679b246dbe92f47e8bcd8954b634",
+   "sha256": "ddd38910c8291cd495b416665e4abfb320fe56761473ebe3c8309250be1ecd1c",
+   "toolchain_ok": true,
+   "variant": "pinned"
+  },
+  "oxilean": {
+   "available": true,
+   "byte_identity": false,
+   "detail": "oxilean-verify 0.1.7 from 906967a92fe8 (sha256 47b474c3382e9366\u2026)",
+   "executable": "$WORK/oxi/oxilean-verify",
+   "identity_established": false,
+   "present": true,
+   "provenance_ok": true,
+   "provenance_rust_toolchain": "1.97.0",
+   "registered_sha256": "f6b543187edb1b40e02c5aaafc1b7cbf1d4f66ec239c33b861681e7103084ab0",
+   "sha256": "47b474c3382e9366913acceb156f98a445f1d21a8a84948ebb689001b4757575",
+   "toolchain_ok": true
+  }
+ }
+}

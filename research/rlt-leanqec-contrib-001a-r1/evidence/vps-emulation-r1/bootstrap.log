@@ -1,0 +1,19 @@
+bootstrap-r1: rustc 1.97.0 (2d8144b78 2026-07-07); cargo 1.97.0 (c980f4866 2026-06-30); RUSTUP_TOOLCHAIN=1.97.0; removed: none; work: /w/work
+== mathlib-cache
+{"command": ["lake", "exe", "cache", "get", "Mathlib.Data.ZMod.Basic", "Mathlib.InformationTheory.Hamming", "Mathlib.LinearAlgebra.Matrix.ToLin", "Mathlib.Data.Matrix.ColumnRowPartitioned", "Mathlib.LinearAlgebra.Matrix.Kronecker", "Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected"], "cpu_s": 114.21, "exit": 0, "id": "mathlib-cache", "log": "mathlib-cache.log", "peak_rss_process_kib": 972676, "peak_rss_tree_kib": 1770600, "wall_s": 137.08}
+== lean4export-build
+{"command": ["lake", "build"], "cpu_s": 10.35, "exit": 0, "id": "lean4export-build", "log": "lean4export-build.log", "peak_rss_process_kib": 1502576, "peak_rss_tree_kib": 1634668, "wall_s": 25.03}
+== rlt-kernel-build
+{"command": ["cargo", "build", "--release", "--locked"], "cpu_s": 64.94, "exit": 0, "id": "rlt-kernel-build", "log": "rlt-kernel-build.log", "peak_rss_process_kib": 402536, "peak_rss_tree_kib": 614288, "wall_s": 42.49}
+== nanoda-build
+{"command": ["sh", "backends/nanoda/build.sh", "pinned", "/w/work/nanoda"], "cpu_s": 35.81, "exit": 0, "id": "nanoda-build", "log": "nanoda-build.log", "peak_rss_process_kib": 333688, "peak_rss_tree_kib": 507624, "wall_s": 21.03}
+== oxilean-build
+{"command": ["bash", "rlt-oxi-001/baseline.sh", "/w/work/oxi", "--skip-tests"], "cpu_s": 53.72, "exit": 0, "id": "oxilean-build", "log": "oxilean-build.log", "peak_rss_process_kib": 1015312, "peak_rss_tree_kib": 1428584, "wall_s": 51.51}
+bootstrap complete: /w/work
+oxilean      47b474c3382e9366913acceb156f98a445f1d21a8a84948ebb689001b4757575  DIFFERS from registered f6b543187edb1b40...
+nanoda       ddd38910c8291cd495b416665e4abfb320fe56761473ebe3c8309250be1ecd1c  DIFFERS from registered 49091e5c4886b621...
+rlt          a9399db083c8de111c2deba26130a8b1c79f649340ac2ec458057bef2c23c251  
+lean4export  8e763913b03762488571a93ced6ec1a4e04f7d8eebbe40bd1215ba41a6bd4449  
+build environment: DIFFERS: crtbeginS.o from 'libgcc-11-dev 11.4.0-1ubuntu1~22.04.5' (registered 'libgcc-13-dev 13.3.0-6ubuntu2~24.04.1'); crtendS.o from 'libgcc-11-dev 11.4.0-1ubuntu1~22.04.5' (registered 'libgcc-13-dev 13.3.0-6ubuntu2~24.04.1')
+bootstrap-r1 complete: /w/work
+bootstrap exit 0

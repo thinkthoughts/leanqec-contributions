@@ -1,0 +1,8 @@
+✖ [1711/1711] Building submissions.N05_FalseOddRow (1.7s)
+error: submissions/N05_FalseOddRow.lean:7:52: Tactic `decide` proved that the proposition
+  oddRow * oddRow.transpose = 0
+is false
+error: Lean exited with code 1
+Some required targets logged failures:
+- submissions.N05_FalseOddRow
+error: build failed

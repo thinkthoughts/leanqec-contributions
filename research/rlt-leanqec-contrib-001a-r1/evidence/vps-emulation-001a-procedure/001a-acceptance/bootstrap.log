@@ -1,0 +1,12 @@
+== mathlib-cache
+{"command": ["lake", "exe", "cache", "get", "Mathlib.Data.ZMod.Basic", "Mathlib.InformationTheory.Hamming", "Mathlib.LinearAlgebra.Matrix.ToLin", "Mathlib.Data.Matrix.ColumnRowPartitioned", "Mathlib.LinearAlgebra.Matrix.Kronecker", "Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected"], "cpu_s": 107.66, "exit": 0, "id": "mathlib-cache", "log": "mathlib-cache.log", "peak_rss_process_kib": 1014776, "peak_rss_tree_kib": 1816848, "wall_s": 92.47}
+== lean4export-build
+{"command": ["lake", "build"], "cpu_s": 8.95, "exit": 0, "id": "lean4export-build", "log": "lean4export-build.log", "peak_rss_process_kib": 1553148, "peak_rss_tree_kib": 1675176, "wall_s": 7.89}
+== rlt-kernel-build
+{"command": ["cargo", "build", "--release", "--locked"], "cpu_s": 57.21, "exit": 0, "id": "rlt-kernel-build", "log": "rlt-kernel-build.log", "peak_rss_process_kib": 404812, "peak_rss_tree_kib": 614732, "wall_s": 32.14}
+== nanoda-build
+{"command": ["sh", "backends/nanoda/build.sh", "pinned", "/w/work/nanoda"], "cpu_s": 36.51, "exit": 0, "id": "nanoda-build", "log": "nanoda-build.log", "peak_rss_process_kib": 333472, "peak_rss_tree_kib": 507452, "wall_s": 21.7}
+== oxilean-build
+{"command": ["bash", "rlt-oxi-001/baseline.sh", "/w/work/oxi", "--skip-tests"], "cpu_s": 48.47, "exit": 0, "id": "oxilean-build", "log": "oxilean-build.log", "peak_rss_process_kib": 989708, "peak_rss_tree_kib": 1405176, "wall_s": 46.9}
+bootstrap complete: /w/work
+bootstrap exit 0

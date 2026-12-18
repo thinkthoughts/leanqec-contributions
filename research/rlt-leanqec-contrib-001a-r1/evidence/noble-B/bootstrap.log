@@ -1,0 +1,19 @@
+bootstrap-r1: rustc 1.97.0 (2d8144b78 2026-07-07); cargo 1.97.0 (c980f4866 2026-06-30); RUSTUP_TOOLCHAIN=1.97.0; removed: none; work: /w/work
+== mathlib-cache
+{"command": ["lake", "exe", "cache", "get", "Mathlib.Data.ZMod.Basic", "Mathlib.InformationTheory.Hamming", "Mathlib.LinearAlgebra.Matrix.ToLin", "Mathlib.Data.Matrix.ColumnRowPartitioned", "Mathlib.LinearAlgebra.Matrix.Kronecker", "Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected"], "cpu_s": 125.32, "exit": 0, "id": "mathlib-cache", "log": "mathlib-cache.log", "peak_rss_process_kib": 978880, "peak_rss_tree_kib": 1768096, "wall_s": 157.55}
+== lean4export-build
+{"command": ["lake", "build"], "cpu_s": 9.2, "exit": 0, "id": "lean4export-build", "log": "lean4export-build.log", "peak_rss_process_kib": 1507376, "peak_rss_tree_kib": 1609836, "wall_s": 38.03}
+== rlt-kernel-build
+{"command": ["cargo", "build", "--release", "--locked"], "cpu_s": 58.94, "exit": 0, "id": "rlt-kernel-build", "log": "rlt-kernel-build.log", "peak_rss_process_kib": 406272, "peak_rss_tree_kib": 616412, "wall_s": 33.05}
+== nanoda-build
+{"command": ["sh", "backends/nanoda/build.sh", "pinned", "/w/work/nanoda"], "cpu_s": 34.88, "exit": 0, "id": "nanoda-build", "log": "nanoda-build.log", "peak_rss_process_kib": 337136, "peak_rss_tree_kib": 518984, "wall_s": 21.36}
+== oxilean-build
+{"command": ["bash", "rlt-oxi-001/baseline.sh", "/w/work/oxi", "--skip-tests"], "cpu_s": 52.5, "exit": 0, "id": "oxilean-build", "log": "oxilean-build.log", "peak_rss_process_kib": 1016272, "peak_rss_tree_kib": 1423660, "wall_s": 50.64}
+bootstrap complete: /w/work
+oxilean      f6b543187edb1b40e02c5aaafc1b7cbf1d4f66ec239c33b861681e7103084ab0  matches registered
+nanoda       49091e5c4886b621ba58d479b1287a1db16c679b246dbe92f47e8bcd8954b634  matches registered
+rlt          28a7a23aba1e077f8bd7d65a9c64420e7febcacd2bc60fbafccbe9a8d6d1c398  
+lean4export  8e763913b03762488571a93ced6ec1a4e04f7d8eebbe40bd1215ba41a6bd4449  
+build environment: matches the registered reference
+bootstrap-r1 complete: /w/work
+bootstrap exit 0

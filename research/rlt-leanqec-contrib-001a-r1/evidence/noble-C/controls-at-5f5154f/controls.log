@@ -1,0 +1,18 @@
+PASS  PC-R00-unaltered                   {"non_pass_rows": {}, "identity_established": {"oxilean": true, "nanoda": true}}
+PASS  NC-R01a-rust-version-provenance    {"ID-rust-toolchain": {"verdict": "FAIL", "reason_matched": true}, "ID-oxilean-provenance": {"verdict": "FAIL", "reason_matched": true}, "identity_est
+PASS  NC-R01b-rust-version-preflight     {"exit": 65, "stderr": "AIN=1.97.0, rustc reports 'rustc 1.100.0 (0ef1bc386 2026-11-09)', not 'rustc 1.97.0 (2d8144b78 2026-07-07)'. Install it withou
+PASS  NC-R02-executable-digest           {"ID-oxilean-build": {"verdict": "FAIL", "reason_matched": true}, "identity_established": {"oxilean": false, "nanoda": true}}
+PASS  NC-R03a-oxilean-provenance         {"ID-oxilean-provenance": {"verdict": "FAIL", "reason_matched": true}, "identity_established": {"oxilean": false, "nanoda": true}}
+PASS  NC-R03b-nanoda-provenance          {"ID-nanoda-provenance": {"verdict": "FAIL", "reason_matched": true}, "ID-nanoda-build": {"verdict": "FAIL", "reason_matched": true}, "identity_establ
+PASS  NC-R03c-nanoda-provenance-removed  {"ID-rust-toolchain": {"verdict": "FAIL", "reason_matched": true}, "ID-nanoda-provenance": {"verdict": "FAIL", "reason_matched": true}, "ID-nanoda-bui
+PASS  NC-R04a-lockfile                   {"verdict": "FAIL", "differs": ["oxilean/Cargo.lock"]}
+PASS  NC-R04b-lockfile-in-provenance     {"ID-oxilean-provenance": {"verdict": "FAIL", "reason_matched": true}, "identity_established": {"oxilean": false, "nanoda": true}}
+PASS  NC-R05a-stale-no-record            {"ID-rust-toolchain": {"verdict": "FAIL", "reason_matched": true}, "ID-build-record": {"verdict": "FAIL", "reason_matched": true}, "identity_establish
+PASS  NC-R05b-stale-replaced             {"ID-build-record": {"verdict": "FAIL", "reason_matched": true}, "identity_established": {"oxilean": false, "nanoda": false}}
+PASS  NC-R05c-stale-workdir              {"exit": 65, "stderr": "bootstrap-r1: REFUSED: /tmp/r1-controls-lhyyjekq/r05c-work is not empty. Use a new directory: earlier builds are never reused"
+PASS  NC-R06-missing-kernel              {"verdict": "BLOCKED", "observe_called": false, "observed": "not run: nanoda: executable missing", "exit_code": 3}
+PASS  NC-R07a-build-environment          {"ID-build-environment": {"verdict": "FAIL", "reason_matched": true}, "identity_established": {"oxilean": true, "nanoda": true}}
+PASS  NC-R07b-runtime-objects-in-executable {"ID-nanoda-build": {"verdict": "FAIL", "reason_matched": true}, "identity_established": {"oxilean": true, "nanoda": false}}
+PASS  NC-R07c-diagnosis                  {"sections_differing": [".comment"], "comment": ["rustc version 1.97.0 (2d8144b78 2026-07-07)", "GCC: (Ubuntu 11.4.0-1ubuntu1~22.04.5) 11.4.0", "Linke
+PASS  NC-R08-semantic-substitution       {"kernel_row": "INCONCLUSIVE", "executable_identity": "NOT_ESTABLISHED", "ID-nanoda-build": "FAIL", "accepted": false, "exit_code": 1}
+{"PASS": 17, "FAIL": 0}

@@ -1,0 +1,155 @@
+{
+ "accepted": true,
+ "blocked": [
+  "RLT-goals",
+  "RLT-lean-import",
+  "CATALOGUE-status"
+ ],
+ "by_kind": {
+  "baseline": {
+   "BLOCKED": 1,
+   "PASS": 25
+  },
+  "boundary_control": {
+   "PASS": 2
+  },
+  "compatibility": {
+   "BLOCKED": 2,
+   "PASS": 5
+  },
+  "evidence": {
+   "PASS": 4
+  },
+  "negative_control": {
+   "PASS": 16
+  },
+  "positive_control": {
+   "PASS": 3
+  }
+ },
+ "checks": 58,
+ "evidence_levels": {
+  "1 source identity": {
+   "rows": {
+    "PASS": [
+     "ID-fork-preserved",
+     "ID-tool-clean",
+     "ID-tool-lean4export",
+     "ID-tool-oxilean",
+     "ID-tool-rlt",
+     "ID-tool-rlt-rv",
+     "ID-upstream",
+     "ID-upstream-restored"
+    ]
+   },
+   "status": "PASS"
+  },
+  "2 dependency identity": {
+   "rows": {
+    "PASS": [
+     "ID-dependencies",
+     "ID-lockfiles"
+    ]
+   },
+   "status": "PASS"
+  },
+  "3 toolchain identity": {
+   "rows": {
+    "PASS": [
+     "ID-rust-toolchain",
+     "ID-toolchain"
+    ]
+   },
+   "status": "PASS"
+  },
+  "4 build provenance": {
+   "rows": {
+    "PASS": [
+     "ID-build-environment",
+     "ID-build-record",
+     "ID-nanoda-provenance",
+     "ID-oxilean-provenance"
+    ]
+   },
+   "status": "PASS"
+  },
+  "5 executable byte identity": {
+   "rows": {
+    "PASS": [
+     "ID-nanoda-build",
+     "ID-oxilean-build"
+    ]
+   },
+   "status": "PASS"
+  },
+  "6 exported proof-object identity": {
+   "rows": {
+    "PASS": [
+     "ID-goal-export",
+     "N11-truncated-export"
+    ]
+   },
+   "status": "PASS"
+  },
+  "7 independent kernel acceptance": {
+   "rows": {
+    "PASS": [
+     "CAND-ingredients",
+     "IND-engines-boundary",
+     "IND-engines-positive",
+     "IND-goal-closures",
+     "IND-sdk-gate-positive",
+     "N02-sdk-gate",
+     "N03-sdk-gate",
+     "N06-independent",
+     "N07-sdk-gate",
+     "N09-swapped-proof",
+     "N10-missing-target"
+    ]
+   },
+   "status": "PASS"
+  },
+  "8 mathematical statement correspondence": {
+   "rows": {
+    "PASS": [
+     "N08-tampered-statement",
+     "STMT-inventory",
+     "STMT-meaning-digests",
+     "STMT-no-admissions"
+    ]
+   },
+   "status": "PASS"
+  }
+ },
+ "executable_identity_established": {
+  "nanoda": true,
+  "oxilean": true
+ },
+ "exit_code": 0,
+ "failed": [],
+ "format": "rlt-leanqec-contrib/summary/r1",
+ "goals_proved": 0,
+ "inconclusive": [],
+ "kernel_disagreements": 0,
+ "missing_rows": [],
+ "not_run": [],
+ "per_kernel_goal_closure_records": {
+  "nanoda": {
+   "PASS": 3072
+  },
+  "oxilean": {
+   "PASS": 3072
+  }
+ },
+ "phase": "RLT-LEANQEC-CONTRIB-001A-R1",
+ "rlt_identity": "PINNED",
+ "started": true,
+ "unexpected_blocked_or_not_run": [],
+ "verdicts": {
+  "BLOCKED": 3,
+  "FAIL": 0,
+  "INCONCLUSIVE": 0,
+  "NOT_RUN": 0,
+  "PASS": 55
+ }
+}

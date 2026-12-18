@@ -1,0 +1,350 @@
+{
+ "rows": [
+  {
+   "id": "ID-upstream",
+   "001a_verdict": "PASS",
+   "r1_verdict": "PASS",
+   "same_verdict": true,
+   "same_observation": true
+  },
+  {
+   "id": "ID-fork-preserved",
+   "001a_verdict": "PASS",
+   "r1_verdict": "PASS",
+   "same_verdict": true,
+   "same_observation": true
+  },
+  {
+   "id": "ID-toolchain",
+   "001a_verdict": "PASS",
+   "r1_verdict": "PASS",
+   "same_verdict": true,
+   "same_observation": true
+  },
+  {
+   "id": "ID-dependencies",
+   "001a_verdict": "PASS",
+   "r1_verdict": "PASS",
+   "same_verdict": true,
+   "same_observation": true
+  },
+  {
+   "id": "ID-tool-lean4export",
+   "001a_verdict": "PASS",
+   "r1_verdict": "PASS",
+   "same_verdict": true,
+   "same_observation": true
+  },
+  {
+   "id": "ID-tool-rlt-rv",
+   "001a_verdict": "PASS",
+   "r1_verdict": "PASS",
+   "same_verdict": true,
+   "same_observation": true
+  },
+  {
+   "id": "ID-tool-rlt",
+   "001a_verdict": "PASS",
+   "r1_verdict": "PASS",
+   "same_verdict": true,
+   "same_observation": true
+  },
+  {
+   "id": "ID-tool-oxilean",
+   "001a_verdict": "PASS",
+   "r1_verdict": "PASS",
+   "same_verdict": true,
+   "same_observation": true
+  },
+  {
+   "id": "ID-nanoda-build",
+   "001a_verdict": "PASS",
+   "r1_verdict": "PASS",
+   "same_verdict": true,
+   "same_observation": true
+  },
+  {
+   "id": "ID-oxilean-build",
+   "001a_verdict": "PASS",
+   "r1_verdict": "PASS",
+   "same_verdict": true,
+   "same_observation": true
+  },
+  {
+   "id": "LEAN-build",
+   "001a_verdict": "PASS",
+   "r1_verdict": "PASS",
+   "same_verdict": true,
+   "same_observation": true
+  },
+  {
+   "id": "LEAN-acceptance",
+   "001a_verdict": "PASS",
+   "r1_verdict": "PASS",
+   "same_verdict": true,
+   "same_observation": true
+  },
+  {
+   "id": "LEAN-fresh-replay",
+   "001a_verdict": "PASS",
+   "r1_verdict": "PASS",
+   "same_verdict": true,
+   "same_observation": true
+  },
+  {
+   "id": "STMT-inventory",
+   "001a_verdict": "PASS",
+   "r1_verdict": "PASS",
+   "same_verdict": true,
+   "same_observation": true
+  },
+  {
+   "id": "STMT-no-admissions",
+   "001a_verdict": "PASS",
+   "r1_verdict": "PASS",
+   "same_verdict": true,
+   "same_observation": true
+  },
+  {
+   "id": "IND-goal-closures",
+   "001a_verdict": "PASS",
+   "r1_verdict": "PASS",
+   "same_verdict": true,
+   "same_observation": true
+  },
+  {
+   "id": "POS-instances",
+   "001a_verdict": "PASS",
+   "r1_verdict": "PASS",
+   "same_verdict": true,
+   "same_observation": true
+  },
+  {
+   "id": "BND-boundaries",
+   "001a_verdict": "PASS",
+   "r1_verdict": "PASS",
+   "same_verdict": true,
+   "same_observation": true
+  },
+  {
+   "id": "N01_Sorry",
+   "001a_verdict": "PASS",
+   "r1_verdict": "PASS",
+   "same_verdict": true,
+   "same_observation": true
+  },
+  {
+   "id": "N02_SilencedSorry",
+   "001a_verdict": "PASS",
+   "r1_verdict": "PASS",
+   "same_verdict": true,
+   "same_observation": true
+  },
+  {
+   "id": "N03_CustomAxiom",
+   "001a_verdict": "PASS",
+   "r1_verdict": "PASS",
+   "same_verdict": true,
+   "same_observation": true
+  },
+  {
+   "id": "N04_NativeDecide",
+   "001a_verdict": "PASS",
+   "r1_verdict": "PASS",
+   "same_verdict": true,
+   "same_observation": true
+  },
+  {
+   "id": "N05_FalseOddRow",
+   "001a_verdict": "PASS",
+   "r1_verdict": "PASS",
+   "same_verdict": true,
+   "same_observation": true
+  },
+  {
+   "id": "N06_KernelBypass",
+   "001a_verdict": "PASS",
+   "r1_verdict": "PASS",
+   "same_verdict": true,
+   "same_observation": true
+  },
+  {
+   "id": "N07-upstream-scope",
+   "001a_verdict": "PASS",
+   "r1_verdict": "PASS",
+   "same_verdict": true,
+   "same_observation": true
+  },
+  {
+   "id": "N08-upstream-scope",
+   "001a_verdict": "PASS",
+   "r1_verdict": "PASS",
+   "same_verdict": true,
+   "same_observation": true
+  },
+  {
+   "id": "N08-tampered-statement",
+   "001a_verdict": "PASS",
+   "r1_verdict": "PASS",
+   "same_verdict": true,
+   "same_observation": true
+  },
+  {
+   "id": "ID-upstream-restored",
+   "001a_verdict": "PASS",
+   "r1_verdict": "PASS",
+   "same_verdict": true,
+   "same_observation": true
+  },
+  {
+   "id": "IND-sdk-gate-positive",
+   "001a_verdict": "PASS",
+   "r1_verdict": "PASS",
+   "same_verdict": true,
+   "same_observation": true
+  },
+  {
+   "id": "IND-engines-positive",
+   "001a_verdict": "PASS",
+   "r1_verdict": "PASS",
+   "same_verdict": true,
+   "same_observation": true
+  },
+  {
+   "id": "IND-engines-boundary",
+   "001a_verdict": "PASS",
+   "r1_verdict": "PASS",
+   "same_verdict": true,
+   "same_observation": true
+  },
+  {
+   "id": "N06-independent",
+   "001a_verdict": "PASS",
+   "r1_verdict": "PASS",
+   "same_verdict": true,
+   "same_observation": true
+  },
+  {
+   "id": "N09-swapped-proof",
+   "001a_verdict": "PASS",
+   "r1_verdict": "PASS",
+   "same_verdict": true,
+   "same_observation": true
+  },
+  {
+   "id": "N02-sdk-gate",
+   "001a_verdict": "PASS",
+   "r1_verdict": "PASS",
+   "same_verdict": true,
+   "same_observation": true
+  },
+  {
+   "id": "N03-sdk-gate",
+   "001a_verdict": "PASS",
+   "r1_verdict": "PASS",
+   "same_verdict": true,
+   "same_observation": true
+  },
+  {
+   "id": "N07-sdk-gate",
+   "001a_verdict": "PASS",
+   "r1_verdict": "PASS",
+   "same_verdict": true,
+   "same_observation": true
+  },
+  {
+   "id": "N10-missing-target",
+   "001a_verdict": "PASS",
+   "r1_verdict": "PASS",
+   "same_verdict": true,
+   "same_observation": true
+  },
+  {
+   "id": "N11-truncated-export",
+   "001a_verdict": "PASS",
+   "r1_verdict": "PASS",
+   "same_verdict": true,
+   "same_observation": true
+  },
+  {
+   "id": "CAND-ingredients",
+   "001a_verdict": "PASS",
+   "r1_verdict": "PASS",
+   "same_verdict": true,
+   "same_observation": true
+  },
+  {
+   "id": "RLT-instance-iceberg",
+   "001a_verdict": "PASS",
+   "r1_verdict": "PASS",
+   "same_verdict": true,
+   "same_observation": true
+  },
+  {
+   "id": "RLT-instance-walk",
+   "001a_verdict": "PASS",
+   "r1_verdict": "PASS",
+   "same_verdict": true,
+   "same_observation": true
+  },
+  {
+   "id": "RLT-parity-core",
+   "001a_verdict": "PASS",
+   "r1_verdict": "PASS",
+   "same_verdict": true,
+   "same_observation": true
+  },
+  {
+   "id": "RLT-parity-core-in-Q",
+   "001a_verdict": "PASS",
+   "r1_verdict": "PASS",
+   "same_verdict": true,
+   "same_observation": true
+  },
+  {
+   "id": "RLT-negative",
+   "001a_verdict": "PASS",
+   "r1_verdict": "PASS",
+   "same_verdict": true,
+   "same_observation": true
+  },
+  {
+   "id": "RLT-language-boundary",
+   "001a_verdict": "PASS",
+   "r1_verdict": "PASS",
+   "same_verdict": true,
+   "same_observation": true
+  },
+  {
+   "id": "RLT-goals",
+   "001a_verdict": "BLOCKED",
+   "r1_verdict": "BLOCKED",
+   "same_verdict": true,
+   "same_observation": true
+  },
+  {
+   "id": "RLT-lean-import",
+   "001a_verdict": "BLOCKED",
+   "r1_verdict": "BLOCKED",
+   "same_verdict": true,
+   "same_observation": true
+  },
+  {
+   "id": "CATALOGUE-status",
+   "001a_verdict": "BLOCKED",
+   "r1_verdict": "BLOCKED",
+   "same_verdict": true,
+   "same_observation": true
+  },
+  {
+   "id": "COMP-closed-walk",
+   "001a_verdict": "PASS",
+   "r1_verdict": "PASS",
+   "same_verdict": true,
+   "same_observation": true
+  }
+ ],
+ "same_verdict": 49,
+ "same_observation": 49,
+ "of": 49
+}

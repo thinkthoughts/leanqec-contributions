@@ -1,0 +1,32 @@
+{
+ "executables": {},
+ "kernel_states": {
+  "nanoda": {
+   "available": true,
+   "byte_identity": true,
+   "detail": "nanoda_lib per-declaration harness (research comparison engine), pinned build of nanoda_lib 7aa17cf (sha256 49091e5c4886b621\u2026)",
+   "executable": "$WORK/nanoda/rlt-oxi-nanoda-perdecl",
+   "identity_established": true,
+   "present": true,
+   "provenance_ok": true,
+   "provenance_rust_toolchain": "1.97.0",
+   "registered_sha256": "49091e5c4886b621ba58d479b1287a1db16c679b246dbe92f47e8bcd8954b634",
+   "sha256": "49091e5c4886b621ba58d479b1287a1db16c679b246dbe92f47e8bcd8954b634",
+   "toolchain_ok": true,
+   "variant": "pinned"
+  },
+  "oxilean": {
+   "available": true,
+   "byte_identity": true,
+   "detail": "oxilean-verify 0.1.7 from 906967a92fe8 (sha256 f6b543187edb1b40\u2026)",
+   "executable": "$WORK/oxi/oxilean-verify",
+   "identity_established": true,
+   "present": true,
+   "provenance_ok": true,
+   "provenance_rust_toolchain": "1.97.0",
+   "registered_sha256": "f6b543187edb1b40e02c5aaafc1b7cbf1d4f66ec239c33b861681e7103084ab0",
+   "sha256": "f6b543187edb1b40e02c5aaafc1b7cbf1d4f66ec239c33b861681e7103084ab0",
+   "toolchain_ok": true
+  }
+ }
+}

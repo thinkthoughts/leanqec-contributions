@@ -1,0 +1,1 @@
+{"command": ["lean", "--version"], "cpu_s": 0.04, "exit": 0, "id": "lean-version", "log": "lean-version.log", "peak_rss_process_kib": 72296, "peak_rss_tree_kib": 72296, "wall_s": 0.06}

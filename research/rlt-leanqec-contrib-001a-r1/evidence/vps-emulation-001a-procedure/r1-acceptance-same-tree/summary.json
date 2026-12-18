@@ -1,0 +1,189 @@
+{
+ "accepted": false,
+ "blocked": [
+  "IND-goal-closures",
+  "IND-sdk-gate-positive",
+  "IND-engines-positive",
+  "IND-engines-boundary",
+  "N06-independent",
+  "N09-swapped-proof",
+  "N02-sdk-gate",
+  "N03-sdk-gate",
+  "N07-sdk-gate",
+  "N10-missing-target",
+  "CAND-ingredients",
+  "RLT-goals",
+  "RLT-lean-import",
+  "CATALOGUE-status"
+ ],
+ "by_kind": {
+  "baseline": {
+   "BLOCKED": 1,
+   "FAIL": 6,
+   "NOT_RUN": 1,
+   "PASS": 18
+  },
+  "boundary_control": {
+   "BLOCKED": 1,
+   "PASS": 1
+  },
+  "compatibility": {
+   "BLOCKED": 4,
+   "PASS": 3
+  },
+  "evidence": {
+   "PASS": 4
+  },
+  "negative_control": {
+   "BLOCKED": 6,
+   "PASS": 10
+  },
+  "positive_control": {
+   "BLOCKED": 2,
+   "PASS": 1
+  }
+ },
+ "checks": 58,
+ "evidence_levels": {
+  "1 source identity": {
+   "rows": {
+    "PASS": [
+     "ID-fork-preserved",
+     "ID-tool-clean",
+     "ID-tool-lean4export",
+     "ID-tool-oxilean",
+     "ID-tool-rlt",
+     "ID-tool-rlt-rv",
+     "ID-upstream",
+     "ID-upstream-restored"
+    ]
+   },
+   "status": "PASS"
+  },
+  "2 dependency identity": {
+   "rows": {
+    "PASS": [
+     "ID-dependencies",
+     "ID-lockfiles"
+    ]
+   },
+   "status": "PASS"
+  },
+  "3 toolchain identity": {
+   "rows": {
+    "FAIL": [
+     "ID-rust-toolchain"
+    ],
+    "PASS": [
+     "ID-toolchain"
+    ]
+   },
+   "status": "FAIL"
+  },
+  "4 build provenance": {
+   "rows": {
+    "FAIL": [
+     "ID-build-environment",
+     "ID-build-record",
+     "ID-oxilean-provenance"
+    ],
+    "PASS": [
+     "ID-nanoda-provenance"
+    ]
+   },
+   "status": "FAIL"
+  },
+  "5 executable byte identity": {
+   "rows": {
+    "FAIL": [
+     "ID-nanoda-build",
+     "ID-oxilean-build"
+    ]
+   },
+   "status": "FAIL"
+  },
+  "6 exported proof-object identity": {
+   "rows": {
+    "PASS": [
+     "ID-goal-export",
+     "N11-truncated-export"
+    ]
+   },
+   "status": "PASS"
+  },
+  "7 independent kernel acceptance": {
+   "rows": {
+    "BLOCKED": [
+     "CAND-ingredients",
+     "IND-engines-boundary",
+     "IND-engines-positive",
+     "IND-goal-closures",
+     "IND-sdk-gate-positive",
+     "N02-sdk-gate",
+     "N03-sdk-gate",
+     "N06-independent",
+     "N07-sdk-gate",
+     "N09-swapped-proof",
+     "N10-missing-target"
+    ]
+   },
+   "status": "BLOCKED"
+  },
+  "8 mathematical statement correspondence": {
+   "rows": {
+    "PASS": [
+     "N08-tampered-statement",
+     "STMT-inventory",
+     "STMT-meaning-digests",
+     "STMT-no-admissions"
+    ]
+   },
+   "status": "PASS"
+  }
+ },
+ "executable_identity_established": {
+  "nanoda": false,
+  "oxilean": false
+ },
+ "exit_code": 1,
+ "failed": [
+  "ID-nanoda-build",
+  "ID-oxilean-build",
+  "ID-rust-toolchain",
+  "ID-oxilean-provenance",
+  "ID-build-record",
+  "ID-build-environment"
+ ],
+ "format": "rlt-leanqec-contrib/summary/r1",
+ "goals_proved": 0,
+ "inconclusive": [],
+ "kernel_disagreements": "NOT_RUN",
+ "missing_rows": [],
+ "not_run": [
+  "LEAN-fresh-replay"
+ ],
+ "per_kernel_goal_closure_records": "NOT_RUN",
+ "phase": "RLT-LEANQEC-CONTRIB-001A-R1",
+ "rlt_identity": "PINNED",
+ "started": true,
+ "unexpected_blocked_or_not_run": [
+  "CAND-ingredients",
+  "IND-engines-boundary",
+  "IND-engines-positive",
+  "IND-goal-closures",
+  "IND-sdk-gate-positive",
+  "N02-sdk-gate",
+  "N03-sdk-gate",
+  "N06-independent",
+  "N07-sdk-gate",
+  "N09-swapped-proof",
+  "N10-missing-target"
+ ],
+ "verdicts": {
+  "BLOCKED": 14,
+  "FAIL": 6,
+  "INCONCLUSIVE": 0,
+  "NOT_RUN": 1,
+  "PASS": 37
+ }
+}

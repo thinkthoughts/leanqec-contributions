@@ -1,0 +1,18 @@
+PASS         ID-upstream                        {'commit': '357574e7a7c98ccbf3476e774c7e5091009bd9de', 'tree': '2c3a7caea911a28d8d9faa70e8b4b850654ede2c', 'modified': ''}
+PASS         ID-fork-preserved                  []
+PASS         ID-toolchain                       4.30.0 d024af099ca4bf2c86f649261ebf59565dc8c622
+PASS         ID-dependencies                    {}
+PASS         ID-tool-lean4export                a3e35a584f59b390667db7269cd37fca8575e4bf
+PASS         ID-tool-rlt-rv                     d432ab1b250b84db3f0033a0c0691091ea18a1a0
+PASS         ID-tool-rlt                        06763c72114953a9b1f2251b8e7d993aae9674a6
+PASS         ID-tool-oxilean                    fb610ffe3c2b3228f0ce064af50f89efe50ba484
+FAIL         ID-nanoda-build                    ['pinned', 'ddd38910c8291cd495b416665e4abfb320fe56761473ebe3c8309250be1ecd1c']
+Traceback (most recent call last):
+  File "/w/repo001a/research/rlt-leanqec-contrib-001/scripts/accept.py", line 448, in <module>
+    sys.exit(main())
+  File "/w/repo001a/research/rlt-leanqec-contrib-001/scripts/accept.py", line 205, in main
+    ox = OxiLean(oxi_exe)  # refuses a build whose provenance differs from the SDK pins
+  File "/w/work/rlt-rv/sdk/src/rlt_sdk/lean_backends.py", line 147, in __init__
+    raise MissingDependency(f"OxiLean backend unavailable: {st.detail}")
+rlt_sdk.discovery.MissingDependency: OxiLean backend unavailable: build provenance differs from the SDK pins on ['rust_toolchain']
+acceptance exit 1
