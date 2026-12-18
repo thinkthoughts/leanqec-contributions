@@ -62,6 +62,7 @@ def main() -> int:
         return json.dumps([row.get("observed"), row.get("detail")], ensure_ascii=False)
 
     def record(cid, intent, expect, detected: dict, ok: bool):
+        detected = json.loads(json.dumps(detected).replace(str(scratch), "$SCRATCH"))  # no host paths in the evidence
         results.append({"id": cid, "intent": intent, "expected_detection": expect, "observed": detected,
                         "verdict": "PASS" if ok else "FAIL"})
         print(f"{'PASS' if ok else 'FAIL':<5} {cid:<34} {json.dumps(detected, ensure_ascii=False)[:150]}", flush=True)
