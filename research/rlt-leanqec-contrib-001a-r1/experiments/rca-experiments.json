@@ -1,0 +1,332 @@
+{
+ "crt_object_comments_host_noble": {
+  "Scrt1.o": [],
+  "crtbeginS.o": [
+   "GCC: (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0"
+  ],
+  "crtendS.o": [
+   "GCC: (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0"
+  ],
+  "crti.o": [],
+  "crtn.o": []
+ },
+ "environments": {
+  "host-noble": "001A-type machine: Ubuntu 24.04.5, gcc-13 13.3.0-6ubuntu2~24.04.1, libc6-dev 2.39-0ubuntu8.12, binutils 2.42-4ubuntu2.11 (no container)",
+  "jammy-emulation": "container: ubuntu:22.04@sha256:f8094bc50f64..., apt snapshot 20261217T000000Z: gcc-11 11.4.0-1ubuntu1~22.04.5, libc6-dev 2.35-0ubuntu3.19, binutils 2.38-4ubuntu2.14 (matches the VPS report: GCC 11.4.0, GNU ld 2.38)",
+  "noble-20261201": "container (registered R1 image): ubuntu:noble-20261120.1@sha256:168a88cc61bd..., apt snapshot 20261201T000000Z: gcc-13 13.3.0-6ubuntu2~24.04.1, libc6-dev 2.39-0ubuntu8.12, binutils 2.42-4ubuntu2.11",
+  "noble-20261217": "container: ubuntu:24.04@sha256:b70dd3c4c010..., apt snapshot 20261217T000000Z: gcc-13 13.3.0-6ubuntu2~24.04.2, libc6-dev 2.39-0ubuntu8.13, binutils 2.42-4ubuntu2.12"
+ },
+ "experiments": [
+  {
+   "command": "backends/nanoda/build.sh pinned (temporary build path)",
+   "comment": [
+    "rustc version 1.97.0 (2d8144b78 2026-07-07)",
+    "GCC: (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+    "Linker: LLD 22.1.6 (/checkout/src/llvm-project/llvm 08c84e69a84d95936296dfcab0e38b34100725d5)"
+   ],
+   "environment": "host-noble",
+   "equals_registered": true,
+   "equals_vps_observed": false,
+   "id": "E01",
+   "kernel": "nanoda",
+   "rust_toolchain": "1.97.0",
+   "sections_differing_from_registered": [],
+   "sha256": "49091e5c4886b621ba58d479b1287a1db16c679b246dbe92f47e8bcd8954b634"
+  },
+  {
+   "command": "RUSTUP_TOOLCHAIN=1.97.0 rlt-oxi-001/baseline.sh, checkout /home/claude/oxilean",
+   "comment": [
+    "rustc version 1.97.0 (2d8144b78 2026-07-07)",
+    "GCC: (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+    "Linker: LLD 22.1.6 (/checkout/src/llvm-project/llvm 08c84e69a84d95936296dfcab0e38b34100725d5)"
+   ],
+   "environment": "host-noble",
+   "equals_registered": true,
+   "equals_vps_observed": false,
+   "id": "E02",
+   "kernel": "oxilean",
+   "rust_toolchain": "1.97.0",
+   "sections_differing_from_registered": [],
+   "sha256": "f6b543187edb1b40e02c5aaafc1b7cbf1d4f66ec239c33b861681e7103084ab0"
+  },
+  {
+   "command": "RUSTUP_TOOLCHAIN=1.100.0 baseline.sh, fresh clone at /tmp/exp/ox-e1",
+   "comment": [
+    "GCC: (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+    "Linker: LLD 23.1.5 (/checkout/src/llvm-project/llvm 0a5579eb649d3634a9c30ac873300cc2944fa070)",
+    "rustc version 1.100.0 (0ef1bc386 2026-11-09)"
+   ],
+   "environment": "host-noble",
+   "equals_registered": false,
+   "equals_vps_observed": false,
+   "id": "E03",
+   "kernel": "oxilean",
+   "rust_toolchain": "1.100.0",
+   "sections_differing_from_registered": [
+    ".comment",
+    ".data",
+    ".data.rel.ro",
+    ".dynamic",
+    ".dynstr",
+    ".dynsym",
+    ".eh_frame",
+    ".eh_frame_hdr",
+    ".gcc_except_table",
+    ".gnu.version",
+    ".gnu.version_r",
+    ".got.plt",
+    ".init",
+    ".note.gnu.build-id",
+    ".plt",
+    ".rela.dyn",
+    ".rela.plt",
+    ".rodata",
+    ".tdata",
+    ".text"
+   ],
+   "sha256": "65bd81cbb2aed1c342d0f0bccd46104ecf3492059d4fc59c1e3cf35bd2e43405"
+  },
+  {
+   "command": "RUSTUP_TOOLCHAIN=1.97.0 baseline.sh in the E03 checkout: other path, target/ cached from the 1.100.0 build",
+   "comment": [
+    "rustc version 1.97.0 (2d8144b78 2026-07-07)",
+    "GCC: (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+    "Linker: LLD 22.1.6 (/checkout/src/llvm-project/llvm 08c84e69a84d95936296dfcab0e38b34100725d5)"
+   ],
+   "environment": "host-noble",
+   "equals_registered": true,
+   "equals_vps_observed": false,
+   "id": "E04",
+   "kernel": "oxilean",
+   "rust_toolchain": "1.97.0",
+   "sections_differing_from_registered": [],
+   "sha256": "f6b543187edb1b40e02c5aaafc1b7cbf1d4f66ec239c33b861681e7103084ab0"
+  },
+  {
+   "command": "build.sh pinned",
+   "comment": [
+    "rustc version 1.97.0 (2d8144b78 2026-07-07)",
+    "GCC: (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0",
+    "Linker: LLD 22.1.6 (/checkout/src/llvm-project/llvm 08c84e69a84d95936296dfcab0e38b34100725d5)"
+   ],
+   "environment": "noble-20261217",
+   "equals_registered": false,
+   "equals_vps_observed": false,
+   "id": "E05",
+   "kernel": "nanoda",
+   "rust_toolchain": "1.97.0",
+   "sections_differing_from_registered": [
+    ".comment",
+    ".note.gnu.build-id"
+   ],
+   "sha256": "693e601e28147e7f2c4a3652c77a67381c3a9c30242af2a238fd47a73ac8c3ef"
+  },
+  {
+   "command": "baseline.sh (image RUSTUP_TOOLCHAIN=1.97.0), fresh clone",
+   "comment": [
+    "rustc version 1.97.0 (2d8144b78 2026-07-07)",
+    "GCC: (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0",
+    "Linker: LLD 22.1.6 (/checkout/src/llvm-project/llvm 08c84e69a84d95936296dfcab0e38b34100725d5)"
+   ],
+   "environment": "noble-20261217",
+   "equals_registered": false,
+   "equals_vps_observed": false,
+   "id": "E06",
+   "kernel": "oxilean",
+   "rust_toolchain": "1.97.0",
+   "sections_differing_from_registered": [
+    ".comment",
+    ".note.gnu.build-id"
+   ],
+   "sha256": "3da2217d5472811c74afec93ec96cdeb7ccf73b89cc7724da4276a2d58f6ce7f"
+  },
+  {
+   "command": "build.sh pinned",
+   "comment": [
+    "rustc version 1.97.0 (2d8144b78 2026-07-07)",
+    "GCC: (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+    "Linker: LLD 22.1.6 (/checkout/src/llvm-project/llvm 08c84e69a84d95936296dfcab0e38b34100725d5)"
+   ],
+   "environment": "noble-20261201",
+   "equals_registered": true,
+   "equals_vps_observed": false,
+   "id": "E07",
+   "kernel": "nanoda",
+   "rust_toolchain": "1.97.0",
+   "sections_differing_from_registered": [],
+   "sha256": "49091e5c4886b621ba58d479b1287a1db16c679b246dbe92f47e8bcd8954b634"
+  },
+  {
+   "command": "baseline.sh, fresh clone",
+   "comment": [
+    "rustc version 1.97.0 (2d8144b78 2026-07-07)",
+    "GCC: (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+    "Linker: LLD 22.1.6 (/checkout/src/llvm-project/llvm 08c84e69a84d95936296dfcab0e38b34100725d5)"
+   ],
+   "environment": "noble-20261201",
+   "equals_registered": true,
+   "equals_vps_observed": false,
+   "id": "E08",
+   "kernel": "oxilean",
+   "rust_toolchain": "1.97.0",
+   "sections_differing_from_registered": [],
+   "sha256": "f6b543187edb1b40e02c5aaafc1b7cbf1d4f66ec239c33b861681e7103084ab0"
+  },
+  {
+   "command": "build.sh pinned",
+   "comment": [
+    "rustc version 1.97.0 (2d8144b78 2026-07-07)",
+    "GCC: (Ubuntu 11.4.0-1ubuntu1~22.04.5) 11.4.0",
+    "Linker: LLD 22.1.6 (/checkout/src/llvm-project/llvm 08c84e69a84d95936296dfcab0e38b34100725d5)"
+   ],
+   "environment": "jammy-emulation",
+   "equals_registered": false,
+   "equals_vps_observed": true,
+   "id": "E09",
+   "kernel": "nanoda",
+   "rust_toolchain": "1.97.0",
+   "sections_differing_from_registered": [
+    ".comment",
+    ".note.gnu.build-id"
+   ],
+   "sha256": "ddd38910c8291cd495b416665e4abfb320fe56761473ebe3c8309250be1ecd1c"
+  },
+  {
+   "command": "baseline.sh, fresh clone",
+   "comment": [
+    "rustc version 1.97.0 (2d8144b78 2026-07-07)",
+    "GCC: (Ubuntu 11.4.0-1ubuntu1~22.04.5) 11.4.0",
+    "Linker: LLD 22.1.6 (/checkout/src/llvm-project/llvm 08c84e69a84d95936296dfcab0e38b34100725d5)"
+   ],
+   "environment": "jammy-emulation",
+   "equals_registered": false,
+   "equals_vps_observed": false,
+   "id": "E10",
+   "kernel": "oxilean",
+   "rust_toolchain": "1.97.0",
+   "sections_differing_from_registered": [
+    ".comment",
+    ".note.gnu.build-id"
+   ],
+   "sha256": "47b474c3382e9366913acceb156f98a445f1d21a8a84948ebb689001b4757575"
+  },
+  {
+   "command": "RUSTUP_TOOLCHAIN=1.100.0 baseline.sh after rm -rf target",
+   "comment": [
+    "GCC: (Ubuntu 11.4.0-1ubuntu1~22.04.5) 11.4.0",
+    "Linker: LLD 23.1.5 (/checkout/src/llvm-project/llvm 0a5579eb649d3634a9c30ac873300cc2944fa070)",
+    "rustc version 1.100.0 (0ef1bc386 2026-11-09)"
+   ],
+   "environment": "jammy-emulation",
+   "equals_registered": false,
+   "equals_vps_observed": true,
+   "id": "E11",
+   "kernel": "oxilean",
+   "rust_toolchain": "1.100.0",
+   "sections_differing_from_registered": [
+    ".comment",
+    ".data",
+    ".data.rel.ro",
+    ".dynamic",
+    ".dynstr",
+    ".dynsym",
+    ".eh_frame",
+    ".eh_frame_hdr",
+    ".gcc_except_table",
+    ".gnu.version",
+    ".gnu.version_r",
+    ".got.plt",
+    ".init",
+    ".note.gnu.build-id",
+    ".plt",
+    ".rela.dyn",
+    ".rela.plt",
+    ".rodata",
+    ".tdata",
+    ".text"
+   ],
+   "sha256": "464c463a9b9560532c935fe50a4911ea7507a4f1de6d0aa8ec60e483a334bef7"
+  },
+  {
+   "command": "CARGO_ENCODED_RUSTFLAGS='' build.sh pinned (overrides the script's RUSTFLAGS path remapping)",
+   "comment": [
+    "rustc version 1.97.0 (2d8144b78 2026-07-07)",
+    "GCC: (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+    "Linker: LLD 22.1.6 (/checkout/src/llvm-project/llvm 08c84e69a84d95936296dfcab0e38b34100725d5)"
+   ],
+   "environment": "host-noble",
+   "equals_registered": false,
+   "equals_vps_observed": false,
+   "id": "E12",
+   "kernel": "nanoda",
+   "rust_toolchain": "1.97.0",
+   "sections_differing_from_registered": [
+    ".data.rel.ro",
+    ".dynamic",
+    ".eh_frame",
+    ".got.plt",
+    ".note.gnu.build-id",
+    ".rela.dyn",
+    ".rela.plt",
+    ".rodata",
+    ".strtab",
+    ".symtab",
+    ".text"
+   ],
+   "sha256": "557a303896fa59b5f9df06c0f1f484cb227b487ce8d1bc0b7960432c70f60ecc"
+  },
+  {
+   "command": "CARGO_PROFILE_RELEASE_DEBUG=1 build.sh pinned",
+   "comment": [
+    "rustc version 1.97.0 (2d8144b78 2026-07-07)",
+    "GCC: (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+    "Linker: LLD 22.1.6 (/checkout/src/llvm-project/llvm 08c84e69a84d95936296dfcab0e38b34100725d5)"
+   ],
+   "environment": "host-noble",
+   "equals_registered": false,
+   "equals_vps_observed": false,
+   "id": "E13",
+   "kernel": "nanoda",
+   "rust_toolchain": "1.97.0",
+   "sections_differing_from_registered": [
+    ".data.rel.ro",
+    ".debug_abbrev",
+    ".debug_aranges",
+    ".debug_gdb_scripts",
+    ".debug_info",
+    ".debug_line",
+    ".debug_ranges",
+    ".debug_str",
+    ".dynamic",
+    ".eh_frame",
+    ".eh_frame_hdr",
+    ".gcc_except_table",
+    ".got.plt",
+    ".note.gnu.build-id",
+    ".rela.dyn",
+    ".rela.plt",
+    ".rodata",
+    ".shstrtab",
+    ".strtab",
+    ".symtab",
+    ".text"
+   ],
+   "sha256": "eeac5f50450c26480304f45a6482bc7d76560cfa54ae1998fe8b1957a55ceca1"
+  },
+  {
+   "command": "RUSTUP_TOOLCHAIN=1.100.0 build.sh pinned",
+   "environment": "host-noble",
+   "id": "E14",
+   "kernel": "nanoda",
+   "note": "build.sh cannot produce a Nanoda executable with another rustc, consistent with the VPS provenance naming 1.97.0",
+   "outcome": "refused before building: 'build-nanoda: Rust 1.97.0 is required'",
+   "rust_toolchain": "1.100.0",
+   "sha256": null
+  }
+ ],
+ "format": "rlt-leanqec-contrib/r1-experiments/1",
+ "vps_observed": {
+  "nanoda": "ddd38910c8291cd495b416665e4abfb320fe56761473ebe3c8309250be1ecd1c",
+  "oxilean": "464c463a9b9560532c935fe50a4911ea7507a4f1de6d0aa8ec60e483a334bef7"
+ }
+}

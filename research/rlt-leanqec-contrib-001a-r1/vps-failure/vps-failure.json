@@ -1,0 +1,19 @@
+{
+ "format": "rlt-leanqec-contrib/r1-vps-failure/1",
+ "source": "owner's report of the independent VPS reproduction of RLT-LEANQEC-CONTRIB-001A, transcribed into the R1 assignment (2026-12-17). Logs from the VPS itself were not available to R1.",
+ "environment": {"os": "Ubuntu 22.04.5 LTS", "machine": "x86_64", "default_rust": "1.100.0", "cargo_default": "1.100.0",
+                 "additionally_installed_rust": "1.97.0", "gnu_ld": "2.38", "gcc": "11.4.0", "kernel": "6.8.0-138-generic"},
+ "passed": ["evidence manifest (sha256sum -c)", "bootstrap builds", "upstream source identity", "dependency revisions", "Lean toolchain"],
+ "nanoda": {"registered_sha256": "49091e5c4886b621ba58d479b1287a1db16c679b246dbe92f47e8bcd8954b634",
+            "observed_sha256": "ddd38910c8291cd495b416665e4abfb320fe56761473ebe3c8309250be1ecd1c",
+            "provenance": {"variant": "pinned", "toolchain": "1.97.0", "rustc": "rustc 1.97.0 (2d8144b78 2026-07-07)",
+                           "nanoda_commit": "7aa17cf6d5aca6a298db935f5a317076db2d1e25", "nanoda_tree": "cf94c44954e71bc4085c49337491d23f49513b08",
+                           "harness_sha256": "9f24b29f8e3ca22fc3ef57d029559f211f5670b30c8e6ffe387299a22dbc66b9", "patch_sha256": null}},
+ "oxilean": {"registered_sha256": "f6b543187edb1b40e02c5aaafc1b7cbf1d4f66ec239c33b861681e7103084ab0",
+             "observed_sha256": "464c463a9b9560532c935fe50a4911ea7507a4f1de6d0aa8ec60e483a334bef7", "built_with": "Rust 1.100.0"},
+ "termination": ["FAIL ID-nanoda-build",
+                 "rlt_sdk.discovery.MissingDependency: OxiLean backend unavailable: build provenance differs from the SDK pins on ['rust_toolchain']"],
+ "r1_classification": {"ID-nanoda-build FAIL": "explained: Ubuntu 22.04 C runtime objects (crtbeginS.o/crtendS.o from GCC 11.4.0) put a different .comment string, and so a different build-id, into the executable (experiment E09 reproduces ddd38910... exactly)",
+                       "OxiLean provenance refused": "explained: 001A's bootstrap built OxiLean with the default toolchain, 1.100.0 on the VPS (experiment E11 reproduces 464c463a... exactly)",
+                       "traceback": "001A's accept.py constructed OxiLean() without handling MissingDependency, so the run stopped after ID-nanoda-build and wrote no results"}
+}

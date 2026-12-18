@@ -1,0 +1,332 @@
+{
+ "executables": {
+  "nanoda": {
+   "comment": [
+    "rustc version 1.97.0 (2d8144b78 2026-07-07)",
+    "GCC: (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+    "Linker: LLD 22.1.6 (/checkout/src/llvm-project/llvm 08c84e69a84d95936296dfcab0e38b34100725d5)"
+   ],
+   "registered_in": "manifest.json verification_tools.nanoda.harness_executable_sha256",
+   "sections": {
+    ".comment": [
+     "66f059e973107e6d07c176b571ddb0028e677edc503636c3e9614a3207d44591",
+     184
+    ],
+    ".data": [
+     "6ec8d2ad7394d49971bd7293165a3590dd41f2392bff858f38dd4d29916a29af",
+     2592
+    ],
+    ".data.rel.ro": [
+     "cb401f0bd06b0fc593a1d6951f9ec71d1499a0349fd165a9f054e403d19cefb0",
+     27616
+    ],
+    ".dynamic": [
+     "96eb35f1bde2b6995fa5b4145171bc9b880fdfbbbddb6c43356ca53d5fc3d709",
+     480
+    ],
+    ".dynstr": [
+     "68419637f49fe68894ee17c8776a7c24fa77c5d2a995ad45dabb1964790bea9b",
+     1222
+    ],
+    ".dynsym": [
+     "e249eeea5dda0b39e65ea3a5c5339ee90f3234f78e709b8f693dbda4e11936ec",
+     1896
+    ],
+    ".eh_frame": [
+     "70296ab9fec7c41b69cf64346298973dd5e9ab8f656112d7d61801721d553279",
+     82908
+    ],
+    ".eh_frame_hdr": [
+     "c2fb8d3fbbd6a64b183e1efbef651caee2e0fdf4c08a54d103db4d841e6afcd3",
+     12836
+    ],
+    ".fini": [
+     "6a4f3e5efc7c1f7ee7d6f21afd9ed040ba1d7f0b97bb12b016f5b176cc558bd8",
+     13
+    ],
+    ".fini_array": [
+     "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+     8
+    ],
+    ".gcc_except_table": [
+     "7131d233c79fb460f84746f361e2ccccc1424eeb15a3838aa6a0777c525465bc",
+     42880
+    ],
+    ".gnu.hash": [
+     "f58fb8f8f430f4b0572d547b3408ec66047519794f0738352200af84dc3a3e88",
+     28
+    ],
+    ".gnu.version": [
+     "b5979e9a07e89abb07e1d2d3094f306740e54c39e6b3ff0f8d514dfa38ff8f65",
+     158
+    ],
+    ".gnu.version_r": [
+     "1aec4e7ce8c7441dc49c4fe71c6e72275fab4cb7a30a364439ac225ad83fc50a",
+     336
+    ],
+    ".got": [
+     "dc0e1e84944aec123a15f1665836de25d373adc407e36435438870ab9ba0f01d",
+     4584
+    ],
+    ".got.plt": [
+     "5d3e09ae07de301a65be004faff8e7bc6d8241a0b94255b71a310547547811cf",
+     40
+    ],
+    ".init": [
+     "a6d987dd2025e9cb6e1ef8cb1996cf2096521e4948b386d14f14bbd1e969179f",
+     27
+    ],
+    ".init_array": [
+     "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+     16
+    ],
+    ".interp": [
+     "9097c98ea70f6f3b01d50145eb72bf55ad1f4e9713bccf27bd6405d6254eed00",
+     28
+    ],
+    ".note.ABI-tag": [
+     "6e48317ad93a8ac2dc04321465ede06d1274543fc8ab172e68171a9d684bb313",
+     32
+    ],
+    ".note.gnu.build-id": [
+     "c20853ed6237268714bb9a6346a950d682b49fc434e37d51b340cb72d3fd768e",
+     36
+    ],
+    ".plt": [
+     "b9aa7d718b853637508aac430e423bef69add5a3005a20d99e5f510788829364",
+     48
+    ],
+    ".rela.dyn": [
+     "612b1c340c43027a6057c3bfdc39ad6d38d610a0fc3b114d1178c09f724191ec",
+     44448
+    ],
+    ".rela.plt": [
+     "59c2779faaf5656ebf8774e5bd4d4876b6de441d35843445cbf30ba2df583077",
+     48
+    ],
+    ".rodata": [
+     "5649104da68e40fc9502d7012e6daf2a674c105fcb44e58da89d552734074869",
+     83704
+    ],
+    ".shstrtab": [
+     "5301251dd1c31cbf21412c394e20afb71c11a895784782c0aeddfb6b7489a113",
+     339
+    ],
+    ".strtab": [
+     "0240cf295ae11fedf4133005d55beea994f92fae1465816a3c162e078790b205",
+     288211
+    ],
+    ".symtab": [
+     "0ea05fb14ba99f84d5bfc6516edcc8229df777e100a15fd14c7ef04e5db70634",
+     74904
+    ],
+    ".tdata": [
+     "59e7addb5e068640de3f8fb015017e7aa7495430d2533f87d4ece9f7ee548fa3",
+     32
+    ],
+    ".text": [
+     "a166ffcf3af8fcbbb9b343e331e51399c5d166056c0c30bb78d53c4e97642599",
+     934343
+    ],
+    ".tm_clone_table": [
+     "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     0
+    ]
+   },
+   "sha256": "49091e5c4886b621ba58d479b1287a1db16c679b246dbe92f47e8bcd8954b634"
+  },
+  "oxilean": {
+   "comment": [
+    "rustc version 1.97.0 (2d8144b78 2026-07-07)",
+    "GCC: (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+    "Linker: LLD 22.1.6 (/checkout/src/llvm-project/llvm 08c84e69a84d95936296dfcab0e38b34100725d5)"
+   ],
+   "registered_in": "manifest.json verification_tools.oxilean.executable_sha256 (= rlt-sdk OXILEAN_REFERENCE_EXECUTABLE_SHA256)",
+   "sections": {
+    ".comment": [
+     "66f059e973107e6d07c176b571ddb0028e677edc503636c3e9614a3207d44591",
+     184
+    ],
+    ".data": [
+     "43b036db3e4f9d1a48dc761f57923eeb015b93daab7a4826f93e682a5b8a916c",
+     2512
+    ],
+    ".data.rel.ro": [
+     "78a510f7a28ea2cbf86253c6d8e6168cdb66795a7a372f23cbb53aab83f0e2b8",
+     11000
+    ],
+    ".dynamic": [
+     "1811559b48a009fe1d6bac88b8bd93ddf81b13ef05216e2e7a59a6de09e0a1a2",
+     448
+    ],
+    ".dynstr": [
+     "f4c99a0c504e6e16064a23d436e334aa0c48c0ee7353f298e4f3423e617730c1",
+     1180
+    ],
+    ".dynsym": [
+     "52a930b8a167f8a2e1ed9671605412e0b333c6340598afdc98a2e4c8bc4ca0f8",
+     1848
+    ],
+    ".eh_frame": [
+     "89e72b8299addc7a8316d2c0cd2b464cd0720606aae7cd330cf209c4295082e1",
+     74496
+    ],
+    ".eh_frame_hdr": [
+     "5736d7bffe63db1b846875a467c1786b684dc0b305ee044e582f6b6c223c20d2",
+     9876
+    ],
+    ".fini": [
+     "6a4f3e5efc7c1f7ee7d6f21afd9ed040ba1d7f0b97bb12b016f5b176cc558bd8",
+     13
+    ],
+    ".fini_array": [
+     "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+     8
+    ],
+    ".gcc_except_table": [
+     "2288919ec781b63e140e957dce147eb75311a27160c6610a0abc72220a30c947",
+     41828
+    ],
+    ".gnu.hash": [
+     "91c488e59e37da5f0141dd8c8191523a932f7cf96e8aaf5c5a14fdef26a656f7",
+     28
+    ],
+    ".gnu.version": [
+     "ccee575c057bb8edb7c8598724951c244409b1c104dafab553e3c3f6f75a4566",
+     154
+    ],
+    ".gnu.version_r": [
+     "06f4faae62edbf229e6c923b46d8637dcb2db464fa9cf61ee9a1d845697c00e2",
+     288
+    ],
+    ".got": [
+     "4beb641f77c3df2749a5dffc0a23f4270dc4b94e1e940287fc3ebfa05b720662",
+     608
+    ],
+    ".got.plt": [
+     "d3d2d810deeb9c4f9133f27f9c8754cd2be6c64c26d0d17476b52e3f431a1111",
+     40
+    ],
+    ".init": [
+     "7d5b950eeec3bda03e932da59395eec20ced1f7b863e18a669ed65830bd97f08",
+     27
+    ],
+    ".init_array": [
+     "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+     16
+    ],
+    ".interp": [
+     "9097c98ea70f6f3b01d50145eb72bf55ad1f4e9713bccf27bd6405d6254eed00",
+     28
+    ],
+    ".note.ABI-tag": [
+     "6e48317ad93a8ac2dc04321465ede06d1274543fc8ab172e68171a9d684bb313",
+     32
+    ],
+    ".note.gnu.build-id": [
+     "e995592f90b58a523d97deb54d9fb90f1b40b771d054396e734094a785b2b7fe",
+     36
+    ],
+    ".plt": [
+     "a77f824bad3799b6b2e54c45eb357d346e304b6736ecf720d498bbd09bc814a2",
+     48
+    ],
+    ".rela.dyn": [
+     "b9cf6c83087d7ea0cc22454f4ad9a5a1896fa7fce14873bbf9d5cb1fcb57bc0f",
+     14880
+    ],
+    ".rela.plt": [
+     "bae8ae3bca461a6d12c0d854e37dbc8b2a3bc075bcf4e8d0ebbc91947b892f49",
+     48
+    ],
+    ".rodata": [
+     "495dd21b139ce7040a827a92b29a9061db93883ce254e302baf2589aff56b8ea",
+     64912
+    ],
+    ".shstrtab": [
+     "31775e8d29af6ecba15ca73d4728ef0bdaf045de6f847aa96089bb519e0aa4d7",
+     323
+    ],
+    ".tdata": [
+     "68ed75f4b71a492aa54e7c47f64076488a07e8aabc15e6b52776c13fbea51308",
+     72
+    ],
+    ".text": [
+     "d013b275f449952597c43175973bbc4a65047b9884e96189808fd6dc4b302ece",
+     934542
+    ],
+    ".tm_clone_table": [
+     "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     0
+    ]
+   },
+   "sha256": "f6b543187edb1b40e02c5aaafc1b7cbf1d4f66ec239c33b861681e7103084ab0"
+  }
+ },
+ "exported_objects": {
+  "goals": {
+   "from": "001A results.jsonl IND-goal-closures.export_sha256",
+   "records": 3072,
+   "sha256": "32794311808dd6ce09d23d395bb875483523eb279ba99e23aa9f12686ee3b229"
+  }
+ },
+ "format": "rlt-leanqec-contrib/r1-registry/1",
+ "lockfiles": {
+  "oxilean/Cargo.lock": {
+   "from": "thinkthoughts/oxilean fb610ff (= rlt-sdk OXILEAN_CARGO_LOCK_SHA256)",
+   "sha256": "7a4e22b0d38ae539912aac04c33d82465f021f342ac673616ee5bc5e365c6a13"
+  },
+  "rlt-rv/backends/nanoda/harness/Cargo.lock": {
+   "from": "thinkthoughts/rlt-rv d432ab1",
+   "sha256": "cba56cdc20f66951f1c4b2c2a909704570abd208348d8d325dd6b527c4b9eeee"
+  },
+  "rlt/Cargo.lock": {
+   "from": "thinkthoughts/rlt 06763c7",
+   "sha256": "d24d9822b21d690fb790c47022903650ce6287beff95ab0be49c0ff274dbf407"
+  },
+  "upstream/lake-manifest.json": {
+   "from": "manifest.json upstream.files_sha256",
+   "sha256": "7148956e45c1fb5705caf8eb30820ddec6302a4d9cc726b496db04013ad0aaa8"
+  }
+ },
+ "note": "Every executable digest below is the one registered by 001A (research/rlt-leanqec-contrib-001/manifest.json); none was replaced or added. Section digests and .comment strings were read from executables whose SHA-256 equals the registered digest; they serve diagnosis only.",
+ "observed_not_registered": {
+  "nanoda_vps_ubuntu_22_04_rust_1_97_0": "ddd38910c8291cd495b416665e4abfb320fe56761473ebe3c8309250be1ecd1c",
+  "note": "Digests seen on other machines. Recorded as evidence of the failure and of its reproduction; never accepted.",
+  "oxilean_vps_ubuntu_22_04_rust_1_100_0": "464c463a9b9560532c935fe50a4911ea7507a4f1de6d0aa8ec60e483a334bef7"
+ },
+ "phase": "RLT-LEANQEC-CONTRIB-001A-R1",
+ "reference_build_environment": {
+  "cargo": "cargo 1.97.0 (c980f4866 2026-06-30)",
+  "container": {
+   "apt_snapshot": "https://snapshot.ubuntu.com/ubuntu/20261201T000000Z",
+   "base_image": "docker.io/library/ubuntu:noble-20261120.1@sha256:168a88cc61bdd95c8f871e3903d4e0a525e340c2b28a70dadd6d1503ecc7c391",
+   "dockerfile": "container/Dockerfile",
+   "elan": "v4.5.0 sha256 797beeb1244d07a6887942f85b32b5c03339c5a69adbb24ffa6ca747eb6bd5e4",
+   "lean": "leanprover/lean4:v4.30.0 (d024af099ca4bf2c86f649261ebf59565dc8c622)",
+   "rustup_init": "1.29.4 sha256 dd881cd289f588cae10e098b675fe77e2dc66cba7246a2ef2381f33a0f363c13"
+  },
+  "crt_note": "crtbeginS.o and crtendS.o (libgcc-13-dev) carry the .comment string 'GCC: (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0' that rust-lld merges into the executable. Scrt1.o, crti.o and crtn.o (libc6-dev) carry none; a libc6-dev 2.39-0ubuntu8.13 build was observed byte-identical apart from the GCC string, so they are informational.",
+  "crt_object_packages": {
+   "crtbeginS.o": "libgcc-13-dev 13.3.0-6ubuntu2~24.04.1",
+   "crtendS.o": "libgcc-13-dev 13.3.0-6ubuntu2~24.04.1"
+  },
+  "crt_object_packages_informational": {
+   "Scrt1.o": "libc6-dev 2.39-0ubuntu8.12",
+   "crti.o": "libc6-dev 2.39-0ubuntu8.12",
+   "crtn.o": "libc6-dev 2.39-0ubuntu8.12"
+  },
+  "linker": "rust-lld (LLD 22.1.6, shipped with rustc 1.97.0); GNU ld is not used",
+  "machine": "x86_64",
+  "note": "The environment in which the registered digests reproduce: the 001A machine, and the R1 container image built from container/Dockerfile with its default arguments. The C runtime objects are listed because rust-lld copies their .comment section (the GCC package version) into every executable.",
+  "os": "Ubuntu 24.04.5 LTS",
+  "rust_toolchain": "1.97.0",
+  "rustc": "rustc 1.97.0 (2d8144b78 2026-07-07)",
+  "ubuntu_packages": {
+   "binutils": "2.42-4ubuntu2.11",
+   "gcc-13": "13.3.0-6ubuntu2~24.04.1",
+   "libc6-dev": "2.39-0ubuntu8.12",
+   "libgcc-13-dev": "13.3.0-6ubuntu2~24.04.1"
+  }
+ }
+}
